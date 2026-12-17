@@ -1,45 +1,95 @@
-# Japanese Tea Production Data (MAFF)
+# Japanese Tea Production, Matcha Leaf & Export Data (1926–2026)
 
-Japan's green tea output by prefecture, compiled from the Ministry of Agriculture, Forestry and Fisheries (MAFF) Crop Statistics (作物統計) published on [e-Stat](https://www.e-stat.go.jp/).
+Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto auction price ratios, and monthly powdered green tea exports — compiled into clean, documented English/Japanese CSV & JSON files with row-level source URLs.
 
-- **National aracha output, 1926–2025** (100 years)
-- **Prefecture-level aracha output, first-flush output, plucked area and cultivated area, 2015–2025**
-- Each row links to the exact e-Stat source table it came from
+- **100 years of national aracha output & tea farmland (1926–2025)** from Japan's Ministry of Agriculture, Forestry and Fisheries (MAFF) Crop Statistics (作物統計) on [e-Stat](https://www.e-stat.go.jp/)
+- **Prefecture-level annual production, first-flush output, plucked area & cultivated area (2015–2025)** — capturing **Kagoshima overtaking Shizuoka** as Japan's #1 producer (`30,000 t` vs `24,100 t` in 2025)
+- **Five-prefecture preliminary 2026 first-flush (ichibancha) & 2026 tea area comparisons** (kept separate from finalized annual tables)
+- **Japan surveyed tencha (raw matcha leaf) output (2008–2025)** — quadrupled from `1,452 t` to `6,278 t`, with Kagoshima (`2,670 t`) now ahead of Kyoto (`989 t`) and Shizuoka (`875 t`) combined
+- **49-year Kyoto first-harvest tencha-to-sencha auction price ratio (1977–2025)** — hit a record `5.20×` in 2025 (`¥17,124/kg` vs `¥3,294/kg`)
+- **Monthly powdered & other green tea exports (Jan–Oct 2025 vs 2026)** — weight `+7.5%` (`6,889 t → 7,403 t`) vs value `+72.6%` (`¥44.6B → ¥77.0B`)
 
-Interactive charts, methodology and key findings: **https://www.prefecturestea.com/data/japanese-tea-production**
+**Interactive explorer, methodology & live tables:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)  
+**Frictionless Data package descriptor:** [`datapackage.json`](datapackage.json)
 
-## Files
+---
 
-| File | Contents |
-| --- | --- |
-| [`data/japanese-tea-production.csv`](data/japanese-tea-production.csv) | One row per year × scope (`national` or `prefecture`) |
-| [`data/japanese-tea-production.json`](data/japanese-tea-production.json) | Same data, plus units, notes and attribution |
+## Visual Highlights
 
-### CSV columns
+![A Century of Japanese Green Tea (1926-2025): Shrinking Fields, and Kagoshima Overtaking Shizuoka](charts/01-kagoshima-overtakes-shizuoka-1926-2025.png)
+
+![Japan's Powdered Green Tea Exports Grew 7.5% by Weight — and 72.6% by Value](charts/02-matcha-export-value-vs-weight-2025-2026.png)
+
+![Japan's Matcha-Leaf Output Quadrupled — Kagoshima Beats Kyoto + Shizuoka Combined](charts/03-japan-tencha-boom-2008-2025.png)
+
+---
+
+## Files Included
+
+| File | Rows | Scope & Coverage |
+| --- | ---: | --- |
+| [`data/japanese-tea-production.csv`](data/japanese-tea-production.csv) | 269 | Finalized annual aracha, first-flush, plucked area & cultivated area: national `1926–2025` + prefectures `2015–2025` |
+| [`data/japanese-tea-production.json`](data/japanese-tea-production.json) | — | Structured JSON bundle with units, notes, source links, and separate `firstFlush2026Preliminary` block |
+| [`data/ichibancha-2026.csv`](data/ichibancha-2026.csv) | 5 | Separate preliminary 2026 vs 2025 first-flush (`ichibancha`) comparisons for Shizuoka, Kagoshima, Mie, Kyoto & Saitama |
+| [`data/tea-cultivation-area.csv`](data/tea-cultivation-area.csv) | 48 | National + prefecture tea cultivation area (`ha`): 2020 full survey vs preliminary 2026 (`31,900 ha` national) |
+| [`data/tencha-production.csv`](data/tencha-production.csv) | 17 | National surveyed tencha (raw matcha leaf) output in tonnes (`2008–2025`, industry federation surveys) |
+| [`data/tencha-change.csv`](data/tencha-change.csv) | 8 | Prefecture-level tencha output comparison (`2024` vs `2025`) |
+| [`data/kyoto-tencha-sencha-price-ratio.csv`](data/kyoto-tencha-sencha-price-ratio.csv) | 49 | Kyoto Prefecture first-harvest tencha ÷ sencha average price ratio (`1977–2025`, Table 3) |
+| [`data/monthly-powder-exports.csv`](data/monthly-powder-exports.csv) | 10 | Monthly world powdered & other green tea exports (`Jan–Oct 2025` vs `2026`, kg & thousand JPY) |
+| [`datapackage.json`](datapackage.json) | — | Frictionless Tabular Data Package manifest (`v2026.12.16`) |
+
+---
+
+### Core CSV Columns (`data/japanese-tea-production.csv`)
 
 | Column | Meaning |
 | --- | --- |
 | `year` | Crop year |
 | `scope` | `national` or `prefecture` |
 | `prefecture`, `prefecture_ja` | Prefecture name in English and Japanese (`Japan` / `全国` for national rows) |
-| `aracha_tonnes` | Aracha (crude, unrefined tea) output in tonnes |
-| `first_flush_aracha_tonnes` | First-flush (ichibancha) aracha in tonnes |
-| `plucked_area_ha` | Hectares actually plucked (摘採実面積) |
-| `cultivated_area_ha` | Hectares of tea fields (栽培面積) |
-| `share_of_national_aracha_pct` | Prefecture share of the national aracha figure, calculated by us |
-| `source_url` | e-Stat download for the source table |
+| `aracha_tonnes` | Aracha (crude, unrefined tea) output in metric tonnes |
+| `first_flush_aracha_tonnes` | First-flush (`ichibancha`) aracha in metric tonnes |
+| `plucked_area_ha` | Hectares actually plucked (`摘採実面積`) |
+| `cultivated_area_ha` | Hectares of tea fields (`栽培面積`) |
+| `share_of_national_aracha_pct` | Prefecture share of the national aracha figure (calculated from MAFF values) |
+| `source_url` | Direct e-Stat download URL for the production table |
+| `cultivated_area_source_url` | Direct e-Stat download URL for the separate cultivated tea area table (added in `2026.12.16`) |
 
-## Notes on the data
+---
 
-- In main-prefecture survey years, the national aracha total is a MAFF estimate; 2020 was an all-prefecture survey year.
-- The set of surveyed prefectures changes over time. A missing prefecture-year means it was not surveyed, not that production was zero.
-- Long-run national figures exclude Okinawa from 1944 to 1973 and include Amami Oshima from 1955, per MAFF table notes.
-- Shares and percentage changes are our calculations from the MAFF figures.
+## Methodology & Data Notes
 
-## License and attribution
+- **Annual vs. preliminary separation:** All 269 finalized annual rows in `data/japanese-tea-production.csv` remain separate from preliminary 2026 first-flush comparisons (`data/ichibancha-2026.csv`) and preliminary 2026 tea area (`data/tea-cultivation-area.csv`).
+- **Survey coverage:** In main-prefecture survey years, the national aracha total is a MAFF estimate; `2020` was an all-prefecture survey year. A missing prefecture-year means the prefecture was not surveyed, not that output was zero.
+- **Long-run national series:** Excludes Okinawa from `1944–1973` and includes Amami Oshima from `1955`, per MAFF table notes.
+- **Powdered green tea customs scope:** Japan Customs HS `0902.10-100` and `0902.20-100` (`粉末状`) cover matcha alongside other powdered green teas; unit-value shifts reflect both price increases and product mix.
+- **Derived metrics:** Shares, percentage changes, and price ratios are calculated from the official tables and are not official MAFF statistics.
 
-Source: 「作物統計」(農林水産省 / Ministry of Agriculture, Forestry and Fisheries of Japan), processed and compiled by [Prefectures](https://www.prefecturestea.com). Licensed under the [Public Data License 1.0 (PDL1.0)](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0), which is compatible with CC BY 4.0.
+---
 
-If you use this data, please credit MAFF as the source and link to https://www.prefecturestea.com/data/japanese-tea-production.
+## Related Open Tools
 
-Corrections are welcome via issues.
+- **Interactive Data Explorer:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)
+- **Daily Japanese Tea Label Kanji Challenge:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+- **80-Term Japanese Tea Label Decoder:** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+
+---
+
+## License & Citation
+
+Original Japanese government statistics (MAFF `作物統計` via e-Stat, Kyoto Prefecture Tea Survey) are published under Japan's [Public Data License 1.0 (PDL 1.0)](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0), which is compatible with **CC BY 4.0**. Trade tables are compiled from the [Japan Tea Export Promotion Council](https://nihon-cha.or.jp/export/reference/).
+
+Processed and compiled by [Prefectures](https://www.prefecturestea.com). If you use this dataset or charts, please credit the original Japanese statistical agency and link to `https://www.prefecturestea.com/data/japanese-tea-production`.
+
+```bibtex
+@dataset{prefectures_japan_tea_production_2026,
+  author    = {{Prefectures}},
+  title     = {Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios and Powdered Exports (1926--2026)},
+  year      = {2026},
+  version   = {2026.12.16},
+  url       = {https://www.prefecturestea.com/data/japanese-tea-production},
+  note      = {Compiled from MAFF Crop Statistics (e-Stat), Kyoto Prefecture Tea Survey, and Japan Tea Export Promotion Council}
+}
+```
+
+Corrections and additional e-Stat table requests are welcome via GitHub issues.

@@ -1,1 +1,3184 @@
-{"name":"Japan Green Tea Production by Prefecture","url":"https://www.prefecturestea.com/data/japanese-tea-production","dateModified":"2026-12-11","attribution":"Source: 「作物統計」(農林水産省 / Ministry of Agriculture, Forestry and Fisheries of Japan), processed and compiled by Prefectures. Licensed under the Public Data License 1.0 (PDL1.0).","license":"https://www.digital.go.jp/resources/open_data/public_data_license_v1.0","units":{"aracha":"tonnes of aracha (crude, unrefined tea)","firstFlushAracha":"tonnes of first-flush (ichibancha) aracha","pluckedHa":"hectares actually plucked (摘採実面積)","cultivatedHa":"hectares of tea fields (栽培面積)"},"notes":["National aracha totals in main-prefecture survey years are MAFF estimates; 2020 was an all-prefecture survey year.","The set of surveyed main prefectures changes over time, so a missing prefecture-year means it was not surveyed, not zero production.","Long-run national figures exclude Okinawa from 1944 to 1973 and include Amami Oshima from 1955, per MAFF table notes.","For crop years affected by nuclear-disaster shipping restrictions, including 2011, the national figure is the sum of main prefectures rather than a national estimate, per MAFF long-run table note 7."],"national":[{"year":1926,"aracha":35225.2,"cultivatedHa":44100,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1927,"aracha":36966.9,"cultivatedHa":42900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1928,"aracha":39087.3,"cultivatedHa":42800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1929,"aracha":39392.5,"cultivatedHa":42500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1930,"aracha":38646.9,"cultivatedHa":37800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1931,"aracha":38305.4,"cultivatedHa":37800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1932,"aracha":40410,"cultivatedHa":38000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1933,"aracha":43487.2,"cultivatedHa":38200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1934,"aracha":44204,"cultivatedHa":38600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1935,"aracha":45630.6,"cultivatedHa":39000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1936,"aracha":47943.5,"cultivatedHa":39400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1937,"aracha":53912.6,"cultivatedHa":39800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1938,"aracha":54717,"cultivatedHa":39800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1939,"aracha":57469.6,"cultivatedHa":40000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1940,"aracha":58232.4,"cultivatedHa":40700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1941,"aracha":61907,"cultivatedHa":38900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1942,"aracha":61028,"cultivatedHa":36100,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1943,"aracha":56470.4,"cultivatedHa":34200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1944,"aracha":47074.4,"cultivatedHa":31300,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1945,"aracha":23650.8,"cultivatedHa":26500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1946,"aracha":21418.3,"cultivatedHa":24400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1947,"aracha":22142.4,"cultivatedHa":24600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1948,"aracha":26022.4,"cultivatedHa":25500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1949,"aracha":32582.1,"cultivatedHa":26600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1950,"aracha":41725.6,"cultivatedHa":27400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1951,"aracha":44010.2,"cultivatedHa":28300,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1952,"aracha":57151.7,"cultivatedHa":30000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1953,"aracha":56462.7,"cultivatedHa":33200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1954,"aracha":67830.1,"cultivatedHa":35200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1955,"aracha":72854.2,"cultivatedHa":38600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1956,"aracha":70747.1,"cultivatedHa":42300,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1957,"aracha":72383.2,"cultivatedHa":44800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1958,"aracha":74588.4,"cultivatedHa":46800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1959,"aracha":79478.9,"cultivatedHa":47400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1960,"aracha":77566.3,"cultivatedHa":48500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1961,"aracha":81392,"cultivatedHa":48800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1962,"aracha":77456.9,"cultivatedHa":49100,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1963,"aracha":81099.8,"cultivatedHa":48900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1964,"aracha":83280.1,"cultivatedHa":48700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1965,"aracha":77430.6,"cultivatedHa":48500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1966,"aracha":83150,"cultivatedHa":48400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1967,"aracha":83143.6,"cultivatedHa":48500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1968,"aracha":84971.5,"cultivatedHa":48900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1969,"aracha":89604.3,"cultivatedHa":49700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1970,"aracha":91198.2,"cultivatedHa":51600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1971,"aracha":92911.4,"cultivatedHa":53900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1972,"aracha":94999.5,"cultivatedHa":55500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1973,"aracha":101181.3,"cultivatedHa":57300,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1974,"aracha":95237.7,"cultivatedHa":58400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1975,"aracha":105449,"cultivatedHa":59200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1976,"aracha":100098,"cultivatedHa":59600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1977,"aracha":102301,"cultivatedHa":59700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1978,"aracha":104738,"cultivatedHa":60000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1979,"aracha":98000,"cultivatedHa":60700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1980,"aracha":102300,"cultivatedHa":61000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1981,"aracha":102300,"cultivatedHa":61000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1982,"aracha":98500,"cultivatedHa":61000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1983,"aracha":102700,"cultivatedHa":61000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1984,"aracha":92500,"cultivatedHa":60800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1985,"aracha":95500,"cultivatedHa":60600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1986,"aracha":93600,"cultivatedHa":60200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1987,"aracha":96300,"cultivatedHa":59900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1988,"aracha":89800,"cultivatedHa":59600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1989,"aracha":90500,"cultivatedHa":59000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1990,"aracha":89900,"cultivatedHa":58500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1991,"aracha":87800,"cultivatedHa":57600,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1992,"aracha":92100,"cultivatedHa":56700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1993,"aracha":92100,"cultivatedHa":55700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1994,"aracha":81800,"cultivatedHa":54500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1995,"aracha":80400,"cultivatedHa":53700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1996,"aracha":88600,"cultivatedHa":52700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1997,"aracha":87100,"cultivatedHa":51800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1998,"aracha":78700,"cultivatedHa":51200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":1999,"aracha":88500,"cultivatedHa":50700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2000,"aracha":84700,"cultivatedHa":50400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2001,"aracha":84500,"cultivatedHa":50100,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2002,"aracha":84200,"cultivatedHa":49700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2003,"aracha":91900,"cultivatedHa":49500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2004,"aracha":100700,"cultivatedHa":49100,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2005,"aracha":100000,"cultivatedHa":48700,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2006,"aracha":91800,"cultivatedHa":48500,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2007,"aracha":94100,"cultivatedHa":48200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2008,"aracha":95500,"cultivatedHa":48000,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2009,"aracha":86000,"cultivatedHa":47300,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2010,"aracha":85000,"cultivatedHa":46800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2011,"aracha":82100,"cultivatedHa":46200,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2012,"aracha":85900,"cultivatedHa":45900,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2013,"aracha":84800,"cultivatedHa":45400,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2014,"aracha":83600,"cultivatedHa":44800,"firstFlushAracha":null,"mainPrefectureTotal":null},{"year":2015,"aracha":79500,"cultivatedHa":44000,"firstFlushAracha":null,"mainPrefectureTotal":76400},{"year":2016,"aracha":80200,"cultivatedHa":43100,"firstFlushAracha":null,"mainPrefectureTotal":77100},{"year":2017,"aracha":82000,"cultivatedHa":42400,"firstFlushAracha":null,"mainPrefectureTotal":78800},{"year":2018,"aracha":86300,"cultivatedHa":41500,"firstFlushAracha":null,"mainPrefectureTotal":81500},{"year":2019,"aracha":81700,"cultivatedHa":40600,"firstFlushAracha":null,"mainPrefectureTotal":76500},{"year":2020,"aracha":69800,"cultivatedHa":39100,"firstFlushAracha":27500,"mainPrefectureTotal":null},{"year":2021,"aracha":78100,"cultivatedHa":38000,"firstFlushAracha":null,"mainPrefectureTotal":70700},{"year":2022,"aracha":77200,"cultivatedHa":36900,"firstFlushAracha":null,"mainPrefectureTotal":69900},{"year":2023,"aracha":75200,"cultivatedHa":36000,"firstFlushAracha":null,"mainPrefectureTotal":68000},{"year":2024,"aracha":73900,"cultivatedHa":35100,"firstFlushAracha":null,"mainPrefectureTotal":66900},{"year":2025,"aracha":75100,"cultivatedHa":33400,"firstFlushAracha":null,"mainPrefectureTotal":68000}],"prefectures":[{"year":2015,"prefecture":"shizuoka","aracha":31800,"firstFlushAracha":12600,"pluckedHa":16300,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":40},{"year":2015,"prefecture":"kagoshima","aracha":22700,"firstFlushAracha":7570,"pluckedHa":8020,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":28.6},{"year":2015,"prefecture":"mie","aracha":6830,"firstFlushAracha":3260,"pluckedHa":2830,"name":"Mie","nameJa":"三重","shareOfNationalPct":8.6},{"year":2015,"prefecture":"miyazaki","aracha":3620,"firstFlushAracha":1370,"pluckedHa":1230,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.6},{"year":2015,"prefecture":"kyoto","aracha":3190,"firstFlushAracha":1550,"pluckedHa":1410,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":4},{"year":2015,"prefecture":"fukuoka","aracha":1940,"firstFlushAracha":1150,"pluckedHa":1440,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.4},{"year":2015,"prefecture":"nara","aracha":1700,"firstFlushAracha":1030,"pluckedHa":648,"name":"Nara","nameJa":"奈良","shareOfNationalPct":2.1},{"year":2015,"prefecture":"kumamoto","aracha":1140,"firstFlushAracha":667,"pluckedHa":1140,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.4},{"year":2015,"prefecture":"saga","aracha":1240,"firstFlushAracha":671,"pluckedHa":802,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.6},{"year":2015,"prefecture":"saitama","aracha":598,"firstFlushAracha":464,"pluckedHa":652,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":0.8},{"year":2015,"prefecture":"aichi","aracha":887,"firstFlushAracha":624,"pluckedHa":495,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1.1},{"year":2015,"prefecture":"nagasaki","aracha":709,"firstFlushAracha":420,"pluckedHa":625,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":0.9},{"year":2016,"prefecture":"shizuoka","aracha":30700,"firstFlushAracha":12100,"pluckedHa":15900,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":38.3},{"year":2016,"prefecture":"kagoshima","aracha":24600,"firstFlushAracha":7440,"pluckedHa":7890,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":30.7},{"year":2016,"prefecture":"mie","aracha":6370,"firstFlushAracha":2870,"pluckedHa":2780,"name":"Mie","nameJa":"三重","shareOfNationalPct":7.9},{"year":2016,"prefecture":"miyazaki","aracha":3760,"firstFlushAracha":1210,"pluckedHa":1220,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.7},{"year":2016,"prefecture":"kyoto","aracha":3190,"firstFlushAracha":1560,"pluckedHa":1420,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":4},{"year":2016,"prefecture":"fukuoka","aracha":1870,"firstFlushAracha":1080,"pluckedHa":1460,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.3},{"year":2016,"prefecture":"nara","aracha":1720,"firstFlushAracha":994,"pluckedHa":637,"name":"Nara","nameJa":"奈良","shareOfNationalPct":2.1},{"year":2016,"prefecture":"kumamoto","aracha":1280,"firstFlushAracha":687,"pluckedHa":1070,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2016,"prefecture":"saga","aracha":1240,"firstFlushAracha":654,"pluckedHa":774,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.5},{"year":2016,"prefecture":"saitama","aracha":652,"firstFlushAracha":520,"pluckedHa":687,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":0.8},{"year":2016,"prefecture":"aichi","aracha":914,"firstFlushAracha":546,"pluckedHa":488,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1.1},{"year":2016,"prefecture":"nagasaki","aracha":775,"firstFlushAracha":455,"pluckedHa":623,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":1},{"year":2017,"prefecture":"shizuoka","aracha":30800,"firstFlushAracha":11000,"pluckedHa":15600,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":37.6},{"year":2017,"prefecture":"kagoshima","aracha":26600,"firstFlushAracha":7880,"pluckedHa":7930,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":32.4},{"year":2017,"prefecture":"mie","aracha":6130,"firstFlushAracha":2560,"pluckedHa":2720,"name":"Mie","nameJa":"三重","shareOfNationalPct":7.5},{"year":2017,"prefecture":"miyazaki","aracha":3770,"firstFlushAracha":1310,"pluckedHa":1210,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.6},{"year":2017,"prefecture":"kyoto","aracha":3160,"firstFlushAracha":1460,"pluckedHa":1410,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.9},{"year":2017,"prefecture":"fukuoka","aracha":1920,"firstFlushAracha":1010,"pluckedHa":1440,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.3},{"year":2017,"prefecture":"nara","aracha":1710,"firstFlushAracha":1010,"pluckedHa":642,"name":"Nara","nameJa":"奈良","shareOfNationalPct":2.1},{"year":2017,"prefecture":"kumamoto","aracha":1290,"firstFlushAracha":605,"pluckedHa":1030,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2017,"prefecture":"saga","aracha":1170,"firstFlushAracha":623,"pluckedHa":766,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.4},{"year":2017,"prefecture":"saitama","aracha":698,"firstFlushAracha":457,"pluckedHa":674,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":0.9},{"year":2017,"prefecture":"aichi","aracha":880,"firstFlushAracha":526,"pluckedHa":478,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1.1},{"year":2017,"prefecture":"nagasaki","aracha":718,"firstFlushAracha":426,"pluckedHa":596,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":0.9},{"year":2018,"prefecture":"shizuoka","aracha":33400,"firstFlushAracha":12700,"pluckedHa":15100,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":38.7},{"year":2018,"prefecture":"kagoshima","aracha":28100,"firstFlushAracha":8770,"pluckedHa":7990,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":32.6},{"year":2018,"prefecture":"mie","aracha":6240,"firstFlushAracha":2790,"pluckedHa":2690,"name":"Mie","nameJa":"三重","shareOfNationalPct":7.2},{"year":2018,"prefecture":"miyazaki","aracha":3800,"firstFlushAracha":1260,"pluckedHa":1190,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.4},{"year":2018,"prefecture":"kyoto","aracha":3070,"firstFlushAracha":1420,"pluckedHa":1400,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.6},{"year":2018,"prefecture":"fukuoka","aracha":1890,"firstFlushAracha":951,"pluckedHa":1440,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.2},{"year":2018,"prefecture":"kumamoto","aracha":1260,"firstFlushAracha":594,"pluckedHa":1020,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.5},{"year":2018,"prefecture":"saga","aracha":1270,"firstFlushAracha":602,"pluckedHa":723,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.5},{"year":2018,"prefecture":"saitama","aracha":898,"firstFlushAracha":477,"pluckedHa":657,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1},{"year":2018,"prefecture":"aichi","aracha":863,"firstFlushAracha":542,"pluckedHa":468,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1},{"year":2018,"prefecture":"nagasaki","aracha":733,"firstFlushAracha":396,"pluckedHa":578,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":0.8},{"year":2019,"prefecture":"shizuoka","aracha":29500,"firstFlushAracha":11000,"pluckedHa":14400,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":36.1},{"year":2019,"prefecture":"kagoshima","aracha":28000,"firstFlushAracha":8270,"pluckedHa":7960,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":34.3},{"year":2019,"prefecture":"mie","aracha":5910,"firstFlushAracha":2480,"pluckedHa":2620,"name":"Mie","nameJa":"三重","shareOfNationalPct":7.2},{"year":2019,"prefecture":"miyazaki","aracha":3510,"firstFlushAracha":1250,"pluckedHa":1160,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.3},{"year":2019,"prefecture":"kyoto","aracha":2900,"firstFlushAracha":1310,"pluckedHa":1400,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.5},{"year":2019,"prefecture":"fukuoka","aracha":1780,"firstFlushAracha":957,"pluckedHa":1490,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.2},{"year":2019,"prefecture":"kumamoto","aracha":1270,"firstFlushAracha":600,"pluckedHa":980,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2019,"prefecture":"saga","aracha":1240,"firstFlushAracha":574,"pluckedHa":679,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.5},{"year":2019,"prefecture":"saitama","aracha":881,"firstFlushAracha":449,"pluckedHa":629,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1.1},{"year":2019,"prefecture":"aichi","aracha":832,"firstFlushAracha":504,"pluckedHa":463,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1},{"year":2019,"prefecture":"nagasaki","aracha":693,"firstFlushAracha":373,"pluckedHa":559,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":0.8},{"year":2020,"prefecture":"shizuoka","aracha":25200,"firstFlushAracha":9420,"pluckedHa":13700,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":36.1},{"year":2020,"prefecture":"kagoshima","aracha":23900,"firstFlushAracha":8010,"pluckedHa":7970,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":34.2},{"year":2020,"prefecture":"mie","aracha":5080,"firstFlushAracha":2090,"pluckedHa":2520,"name":"Mie","nameJa":"三重","shareOfNationalPct":7.3},{"year":2020,"prefecture":"miyazaki","aracha":3060,"firstFlushAracha":1090,"pluckedHa":1080,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":4.4},{"year":2020,"prefecture":"kyoto","aracha":2360,"firstFlushAracha":1250,"pluckedHa":1390,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.4},{"year":2020,"prefecture":"fukuoka","aracha":1600,"firstFlushAracha":865,"pluckedHa":1480,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.3},{"year":2020,"prefecture":"nara","aracha":1490,"firstFlushAracha":950,"pluckedHa":585,"name":"Nara","nameJa":"奈良","shareOfNationalPct":2.1},{"year":2020,"prefecture":"kumamoto","aracha":1120,"firstFlushAracha":594,"pluckedHa":950,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2020,"prefecture":"saga","aracha":1140,"firstFlushAracha":533,"pluckedHa":635,"name":"Saga","nameJa":"佐賀","shareOfNationalPct":1.6},{"year":2020,"prefecture":"saitama","aracha":754,"firstFlushAracha":440,"pluckedHa":610,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1.1},{"year":2020,"prefecture":"aichi","aracha":744,"firstFlushAracha":454,"pluckedHa":425,"name":"Aichi","nameJa":"愛知","shareOfNationalPct":1.1},{"year":2020,"prefecture":"nagasaki","aracha":578,"firstFlushAracha":322,"pluckedHa":510,"name":"Nagasaki","nameJa":"長崎","shareOfNationalPct":0.8},{"year":2020,"prefecture":"shiga","aracha":549,"firstFlushAracha":218,"pluckedHa":339,"name":"Shiga","nameJa":"滋賀","shareOfNationalPct":0.8},{"year":2020,"prefecture":"oita","aracha":549,"firstFlushAracha":286,"pluckedHa":438,"name":"Oita","nameJa":"大分","shareOfNationalPct":0.8},{"year":2020,"prefecture":"gifu","aracha":470,"firstFlushAracha":269,"pluckedHa":457,"name":"Gifu","nameJa":"岐阜","shareOfNationalPct":0.7},{"year":2020,"prefecture":"ibaraki","aracha":260,"firstFlushAracha":109,"pluckedHa":156,"name":"Ibaraki","nameJa":"茨城","shareOfNationalPct":0.4},{"year":2020,"prefecture":"kochi","aracha":168,"firstFlushAracha":85,"pluckedHa":188,"name":"Kochi","nameJa":"高知","shareOfNationalPct":0.2},{"year":2020,"prefecture":"kanagawa","aracha":146,"firstFlushAracha":90,"pluckedHa":131,"name":"Kanagawa","nameJa":"神奈川","shareOfNationalPct":0.2},{"year":2020,"prefecture":"tokushima","aracha":118,"firstFlushAracha":90,"pluckedHa":188,"name":"Tokushima","nameJa":"徳島","shareOfNationalPct":0.2},{"year":2020,"prefecture":"shimane","aracha":115,"firstFlushAracha":40,"pluckedHa":69,"name":"Shimane","nameJa":"島根","shareOfNationalPct":0.2},{"year":2020,"prefecture":"yamaguchi","aracha":72,"firstFlushAracha":26,"pluckedHa":41,"name":"Yamaguchi","nameJa":"山口","shareOfNationalPct":0.1},{"year":2020,"prefecture":"okayama","aracha":51,"firstFlushAracha":25,"pluckedHa":40,"name":"Okayama","nameJa":"岡山","shareOfNationalPct":0.1},{"year":2020,"prefecture":"ehime","aracha":44,"firstFlushAracha":38,"pluckedHa":75,"name":"Ehime","nameJa":"愛媛","shareOfNationalPct":0.1},{"year":2020,"prefecture":"hyogo","aracha":42,"firstFlushAracha":21,"pluckedHa":41,"name":"Hyogo","nameJa":"兵庫","shareOfNationalPct":0.1},{"year":2020,"prefecture":"tokyo","aracha":41,"firstFlushAracha":30,"pluckedHa":43,"name":"Tokyo","nameJa":"東京","shareOfNationalPct":0.1},{"year":2020,"prefecture":"yamanashi","aracha":31,"firstFlushAracha":27,"pluckedHa":51,"name":"Yamanashi","nameJa":"山梨","shareOfNationalPct":0},{"year":2020,"prefecture":"okinawa","aracha":24,"firstFlushAracha":8,"pluckedHa":15,"name":"Okinawa","nameJa":"沖縄","shareOfNationalPct":0},{"year":2020,"prefecture":"tottori","aracha":20,"firstFlushAracha":6,"pluckedHa":8,"name":"Tottori","nameJa":"鳥取","shareOfNationalPct":0},{"year":2020,"prefecture":"chiba","aracha":18,"firstFlushAracha":15,"pluckedHa":22,"name":"Chiba","nameJa":"千葉","shareOfNationalPct":0},{"year":2020,"prefecture":"nagano","aracha":13,"firstFlushAracha":13,"pluckedHa":24,"name":"Nagano","nameJa":"長野","shareOfNationalPct":0},{"year":2020,"prefecture":"hiroshima","aracha":10,"firstFlushAracha":5,"pluckedHa":7,"name":"Hiroshima","nameJa":"広島","shareOfNationalPct":0},{"year":2020,"prefecture":"wakayama","aracha":8,"firstFlushAracha":7,"pluckedHa":16,"name":"Wakayama","nameJa":"和歌山","shareOfNationalPct":0},{"year":2020,"prefecture":"niigata","aracha":8,"firstFlushAracha":5,"pluckedHa":13,"name":"Niigata","nameJa":"新潟","shareOfNationalPct":0},{"year":2020,"prefecture":"tochigi","aracha":5,"firstFlushAracha":3,"pluckedHa":6,"name":"Tochigi","nameJa":"栃木","shareOfNationalPct":0},{"year":2020,"prefecture":"miyagi","aracha":1,"firstFlushAracha":1,"pluckedHa":2,"name":"Miyagi","nameJa":"宮城","shareOfNationalPct":0},{"year":2020,"prefecture":"ishikawa","aracha":1,"firstFlushAracha":1,"pluckedHa":4,"name":"Ishikawa","nameJa":"石川","shareOfNationalPct":0},{"year":2020,"prefecture":"fukui","aracha":0,"firstFlushAracha":0,"pluckedHa":1,"name":"Fukui","nameJa":"福井","shareOfNationalPct":0},{"year":2021,"prefecture":"shizuoka","aracha":29700,"firstFlushAracha":9680,"pluckedHa":13000,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":38},{"year":2021,"prefecture":"kagoshima","aracha":26500,"firstFlushAracha":7950,"pluckedHa":7960,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":33.9},{"year":2021,"prefecture":"mie","aracha":5360,"firstFlushAracha":1980,"pluckedHa":2400,"name":"Mie","nameJa":"三重","shareOfNationalPct":6.9},{"year":2021,"prefecture":"miyazaki","aracha":3050,"firstFlushAracha":1000,"pluckedHa":1060,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":3.9},{"year":2021,"prefecture":"kyoto","aracha":2450,"firstFlushAracha":1060,"pluckedHa":1370,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.1},{"year":2021,"prefecture":"fukuoka","aracha":1650,"firstFlushAracha":888,"pluckedHa":1450,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.1},{"year":2021,"prefecture":"kumamoto","aracha":1280,"firstFlushAracha":669,"pluckedHa":920,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2021,"prefecture":"saitama","aracha":728,"firstFlushAracha":381,"pluckedHa":595,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":0.9},{"year":2022,"prefecture":"shizuoka","aracha":28600,"firstFlushAracha":10500,"pluckedHa":12300,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":37},{"year":2022,"prefecture":"kagoshima","aracha":26700,"firstFlushAracha":8140,"pluckedHa":7900,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":34.6},{"year":2022,"prefecture":"mie","aracha":5250,"firstFlushAracha":2370,"pluckedHa":2320,"name":"Mie","nameJa":"三重","shareOfNationalPct":6.8},{"year":2022,"prefecture":"miyazaki","aracha":3000,"firstFlushAracha":1030,"pluckedHa":1050,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":3.9},{"year":2022,"prefecture":"kyoto","aracha":2600,"firstFlushAracha":1160,"pluckedHa":1400,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.4},{"year":2022,"prefecture":"fukuoka","aracha":1750,"firstFlushAracha":893,"pluckedHa":1440,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.3},{"year":2022,"prefecture":"kumamoto","aracha":1290,"firstFlushAracha":675,"pluckedHa":900,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.7},{"year":2022,"prefecture":"saitama","aracha":729,"firstFlushAracha":418,"pluckedHa":536,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":0.9},{"year":2023,"prefecture":"shizuoka","aracha":27200,"firstFlushAracha":9060,"pluckedHa":11800,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":36.2},{"year":2023,"prefecture":"kagoshima","aracha":26100,"firstFlushAracha":8440,"pluckedHa":7810,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":34.7},{"year":2023,"prefecture":"mie","aracha":5220,"firstFlushAracha":1960,"pluckedHa":2280,"name":"Mie","nameJa":"三重","shareOfNationalPct":6.9},{"year":2023,"prefecture":"miyazaki","aracha":2940,"firstFlushAracha":970,"pluckedHa":1030,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":3.9},{"year":2023,"prefecture":"kyoto","aracha":2640,"firstFlushAracha":1110,"pluckedHa":1400,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.5},{"year":2023,"prefecture":"fukuoka","aracha":1750,"firstFlushAracha":901,"pluckedHa":1430,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.3},{"year":2023,"prefecture":"kumamoto","aracha":1320,"firstFlushAracha":622,"pluckedHa":870,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.8},{"year":2023,"prefecture":"saitama","aracha":793,"firstFlushAracha":428,"pluckedHa":543,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1.1},{"year":2024,"prefecture":"shizuoka","aracha":25800,"firstFlushAracha":10000,"pluckedHa":11600,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":34.9},{"year":2024,"prefecture":"kagoshima","aracha":27000,"firstFlushAracha":8450,"pluckedHa":7790,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":36.5},{"year":2024,"prefecture":"mie","aracha":5020,"firstFlushAracha":2120,"pluckedHa":2280,"name":"Mie","nameJa":"三重","shareOfNationalPct":6.8},{"year":2024,"prefecture":"miyazaki","aracha":2640,"firstFlushAracha":973,"pluckedHa":1000,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":3.6},{"year":2024,"prefecture":"kyoto","aracha":2780,"firstFlushAracha":1320,"pluckedHa":1300,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3.8},{"year":2024,"prefecture":"fukuoka","aracha":1650,"firstFlushAracha":970,"pluckedHa":1420,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.2},{"year":2024,"prefecture":"kumamoto","aracha":1200,"firstFlushAracha":626,"pluckedHa":799,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.6},{"year":2024,"prefecture":"saitama","aracha":838,"firstFlushAracha":450,"pluckedHa":547,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1.1},{"year":2025,"prefecture":"shizuoka","aracha":24100,"firstFlushAracha":8120,"pluckedHa":10500,"name":"Shizuoka","nameJa":"静岡","shareOfNationalPct":32.1},{"year":2025,"prefecture":"kagoshima","aracha":30000,"firstFlushAracha":8440,"pluckedHa":7670,"name":"Kagoshima","nameJa":"鹿児島","shareOfNationalPct":39.9},{"year":2025,"prefecture":"mie","aracha":4860,"firstFlushAracha":1940,"pluckedHa":2280,"name":"Mie","nameJa":"三重","shareOfNationalPct":6.5},{"year":2025,"prefecture":"miyazaki","aracha":2880,"firstFlushAracha":817,"pluckedHa":950,"name":"Miyazaki","nameJa":"宮崎","shareOfNationalPct":3.8},{"year":2025,"prefecture":"kyoto","aracha":2280,"firstFlushAracha":1070,"pluckedHa":1310,"name":"Kyoto","nameJa":"京都","shareOfNationalPct":3},{"year":2025,"prefecture":"fukuoka","aracha":1850,"firstFlushAracha":849,"pluckedHa":1390,"name":"Fukuoka","nameJa":"福岡","shareOfNationalPct":2.5},{"year":2025,"prefecture":"kumamoto","aracha":1140,"firstFlushAracha":501,"pluckedHa":755,"name":"Kumamoto","nameJa":"熊本","shareOfNationalPct":1.5},{"year":2025,"prefecture":"saitama","aracha":921,"firstFlushAracha":460,"pluckedHa":550,"name":"Saitama","nameJa":"埼玉","shareOfNationalPct":1.2}],"cultivatedArea":[{"year":2015,"prefecture":"shizuoka","hectares":17800,"name":"Shizuoka"},{"year":2015,"prefecture":"kagoshima","hectares":8610,"name":"Kagoshima"},{"year":2015,"prefecture":"mie","hectares":3040,"name":"Mie"},{"year":2015,"prefecture":"miyazaki","hectares":1450,"name":"Miyazaki"},{"year":2015,"prefecture":"kyoto","hectares":1580,"name":"Kyoto"},{"year":2015,"prefecture":"fukuoka","hectares":1560,"name":"Fukuoka"},{"year":2015,"prefecture":"nara","hectares":726,"name":"Nara"},{"year":2015,"prefecture":"kumamoto","hectares":1420,"name":"Kumamoto"},{"year":2015,"prefecture":"saga","hectares":891,"name":"Saga"},{"year":2015,"prefecture":"saitama","hectares":890,"name":"Saitama"},{"year":2015,"prefecture":"aichi","hectares":555,"name":"Aichi"},{"year":2015,"prefecture":"nagasaki","hectares":750,"name":"Nagasaki"},{"year":2015,"prefecture":"shiga","hectares":617,"name":"Shiga"},{"year":2015,"prefecture":"oita","hectares":451,"name":"Oita"},{"year":2015,"prefecture":"gifu","hectares":806,"name":"Gifu"},{"year":2015,"prefecture":"ibaraki","hectares":358,"name":"Ibaraki"},{"year":2015,"prefecture":"kochi","hectares":419,"name":"Kochi"},{"year":2015,"prefecture":"kanagawa","hectares":259,"name":"Kanagawa"},{"year":2015,"prefecture":"tokushima","hectares":254,"name":"Tokushima"},{"year":2015,"prefecture":"shimane","hectares":194,"name":"Shimane"},{"year":2015,"prefecture":"yamaguchi","hectares":80,"name":"Yamaguchi"},{"year":2015,"prefecture":"okayama","hectares":127,"name":"Okayama"},{"year":2015,"prefecture":"ehime","hectares":132,"name":"Ehime"},{"year":2015,"prefecture":"hyogo","hectares":127,"name":"Hyogo"},{"year":2015,"prefecture":"tokyo","hectares":144,"name":"Tokyo"},{"year":2015,"prefecture":"yamanashi","hectares":113,"name":"Yamanashi"},{"year":2015,"prefecture":"okinawa","hectares":31,"name":"Okinawa"},{"year":2015,"prefecture":"tottori","hectares":10,"name":"Tottori"},{"year":2015,"prefecture":"chiba","hectares":203,"name":"Chiba"},{"year":2015,"prefecture":"nagano","hectares":75,"name":"Nagano"},{"year":2015,"prefecture":"hiroshima","hectares":61,"name":"Hiroshima"},{"year":2015,"prefecture":"wakayama","hectares":31,"name":"Wakayama"},{"year":2015,"prefecture":"niigata","hectares":22,"name":"Niigata"},{"year":2015,"prefecture":"tochigi","hectares":66,"name":"Tochigi"},{"year":2015,"prefecture":"miyagi","hectares":14,"name":"Miyagi"},{"year":2015,"prefecture":"ishikawa","hectares":5,"name":"Ishikawa"},{"year":2015,"prefecture":"kagawa","hectares":65,"name":"Kagawa"},{"year":2015,"prefecture":"gunma","hectares":44,"name":"Gunma"},{"year":2015,"prefecture":"iwate","hectares":3,"name":"Iwate"},{"year":2015,"prefecture":"fukui","hectares":2,"name":"Fukui"},{"year":2015,"prefecture":"toyama","hectares":2,"name":"Toyama"},{"year":2015,"prefecture":"fukushima","hectares":1,"name":"Fukushima"},{"year":2020,"prefecture":"shizuoka","hectares":15200,"name":"Shizuoka"},{"year":2020,"prefecture":"kagoshima","hectares":8360,"name":"Kagoshima"},{"year":2020,"prefecture":"mie","hectares":2710,"name":"Mie"},{"year":2020,"prefecture":"miyazaki","hectares":1330,"name":"Miyazaki"},{"year":2020,"prefecture":"kyoto","hectares":1560,"name":"Kyoto"},{"year":2020,"prefecture":"fukuoka","hectares":1540,"name":"Fukuoka"},{"year":2020,"prefecture":"nara","hectares":654,"name":"Nara"},{"year":2020,"prefecture":"kumamoto","hectares":1170,"name":"Kumamoto"},{"year":2020,"prefecture":"saga","hectares":705,"name":"Saga"},{"year":2020,"prefecture":"saitama","hectares":825,"name":"Saitama"},{"year":2020,"prefecture":"aichi","hectares":500,"name":"Aichi"},{"year":2020,"prefecture":"nagasaki","hectares":725,"name":"Nagasaki"},{"year":2020,"prefecture":"shiga","hectares":545,"name":"Shiga"},{"year":2020,"prefecture":"oita","hectares":471,"name":"Oita"},{"year":2020,"prefecture":"gifu","hectares":592,"name":"Gifu"},{"year":2020,"prefecture":"ibaraki","hectares":347,"name":"Ibaraki"},{"year":2020,"prefecture":"kochi","hectares":269,"name":"Kochi"},{"year":2020,"prefecture":"kanagawa","hectares":229,"name":"Kanagawa"},{"year":2020,"prefecture":"tokushima","hectares":217,"name":"Tokushima"},{"year":2020,"prefecture":"shimane","hectares":182,"name":"Shimane"},{"year":2020,"prefecture":"yamaguchi","hectares":70,"name":"Yamaguchi"},{"year":2020,"prefecture":"okayama","hectares":120,"name":"Okayama"},{"year":2020,"prefecture":"ehime","hectares":121,"name":"Ehime"},{"year":2020,"prefecture":"hyogo","hectares":83,"name":"Hyogo"},{"year":2020,"prefecture":"tokyo","hectares":120,"name":"Tokyo"},{"year":2020,"prefecture":"yamanashi","hectares":102,"name":"Yamanashi"},{"year":2020,"prefecture":"okinawa","hectares":24,"name":"Okinawa"},{"year":2020,"prefecture":"tottori","hectares":10,"name":"Tottori"},{"year":2020,"prefecture":"chiba","hectares":185,"name":"Chiba"},{"year":2020,"prefecture":"nagano","hectares":52,"name":"Nagano"},{"year":2020,"prefecture":"hiroshima","hectares":21,"name":"Hiroshima"},{"year":2020,"prefecture":"wakayama","hectares":26,"name":"Wakayama"},{"year":2020,"prefecture":"niigata","hectares":22,"name":"Niigata"},{"year":2020,"prefecture":"tochigi","hectares":20,"name":"Tochigi"},{"year":2020,"prefecture":"miyagi","hectares":14,"name":"Miyagi"},{"year":2020,"prefecture":"ishikawa","hectares":4,"name":"Ishikawa"},{"year":2020,"prefecture":"kagawa","hectares":27,"name":"Kagawa"},{"year":2020,"prefecture":"gunma","hectares":8,"name":"Gunma"},{"year":2020,"prefecture":"iwate","hectares":3,"name":"Iwate"},{"year":2020,"prefecture":"fukui","hectares":2,"name":"Fukui"},{"year":2020,"prefecture":"fukushima","hectares":1,"name":"Fukushima"},{"year":2024,"prefecture":"shizuoka","hectares":12800,"name":"Shizuoka"},{"year":2024,"prefecture":"kagoshima","hectares":8150,"name":"Kagoshima"},{"year":2024,"prefecture":"mie","hectares":2590,"name":"Mie"},{"year":2024,"prefecture":"miyazaki","hectares":1160,"name":"Miyazaki"},{"year":2024,"prefecture":"kyoto","hectares":1500,"name":"Kyoto"},{"year":2024,"prefecture":"fukuoka","hectares":1480,"name":"Fukuoka"},{"year":2024,"prefecture":"kumamoto","hectares":961,"name":"Kumamoto"},{"year":2024,"prefecture":"saitama","hectares":719,"name":"Saitama"},{"year":2025,"prefecture":"shizuoka","hectares":11600,"name":"Shizuoka"},{"year":2025,"prefecture":"kagoshima","hectares":8040,"name":"Kagoshima"},{"year":2025,"prefecture":"mie","hectares":2580,"name":"Mie"},{"year":2025,"prefecture":"miyazaki","hectares":1110,"name":"Miyazaki"},{"year":2025,"prefecture":"kyoto","hectares":1510,"name":"Kyoto"},{"year":2025,"prefecture":"fukuoka","hectares":1450,"name":"Fukuoka"},{"year":2025,"prefecture":"kumamoto","hectares":908,"name":"Kumamoto"},{"year":2025,"prefecture":"saitama","hectares":690,"name":"Saitama"}],"firstFlush2026Preliminary":{"year":2026,"mainPrefectureTotal":24100,"byPrefecture":[{"prefecture":"shizuoka","aracha":10700},{"prefecture":"kagoshima","aracha":9610},{"prefecture":"mie","aracha":2150},{"prefecture":"kyoto","aracha":1130},{"prefecture":"saitama","aracha":475}]},"sources":[{"label":"MAFF crop statistics (作物統計) — industrial crops / tea release index","url":"https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/index.html","note":"Ministry of Agriculture, Forestry and Fisheries landing page listing every tea release and its e-Stat tables."},{"label":"2015 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419574&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2016 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031589180&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2017 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031730165&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2018 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031852259&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2019 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031956897&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2020 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0","note":"All-prefecture survey year (全国調査)."},{"label":"2021 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032210664&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2022 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040068751&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2023 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040187947&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2024 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286495&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2025 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0","note":"Main-prefecture survey (主産県調査) with an estimated national total."},{"label":"2015: cultivated tea area by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0","note":"栽培面積（全国農業地域別・都道府県別）"},{"label":"2020: cultivated tea area by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0","note":"栽培面積（全国農業地域別・都道府県別）"},{"label":"2024: cultivated tea area by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0","note":"栽培面積（全国農業地域別・都道府県別）"},{"label":"2025: cultivated tea area by prefecture (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0","note":"栽培面積（全国農業地域別・都道府県別）"},{"label":"National long-run table: aracha production since 1926 (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379872&fileKind=0","note":"全国累年統計表 茶 荒茶生産量 (1926–2024 crops)."},{"label":"National long-run table: cultivated tea area since 1926 (e-Stat Excel)","url":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0","note":"全国累年統計表 茶 栽培面積 (1926–2024)."},{"label":"2026 first-flush aracha, main prefectures — preliminary (MAFF PDF, 18 Aug 2026)","url":"https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/pdf/syukaku_1tya_26.pdf","note":"令和8年産一番茶の摘採面積、生葉収穫量及び荒茶生産量（主産県）. Preliminary figures."}]}
+{
+	"name": "Japan Green Tea Production by Prefecture",
+	"url": "https://www.prefecturestea.com/data/japanese-tea-production",
+	"dateModified": "2026-12-12",
+	"attribution": "Source: 「作物統計」(農林水産省 / Ministry of Agriculture, Forestry and Fisheries of Japan), processed and compiled by Prefectures. Licensed under the Public Data License 1.0 (PDL1.0).",
+	"license": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+	"units": {
+		"freshKgPer10a": "kilograms of fresh leaves per 1,000 square metres",
+		"freshTonnes": "tonnes of fresh leaves",
+		"arachaTonnes": "tonnes of crude tea",
+		"aracha": "tonnes of aracha (crude, unrefined tea)",
+		"firstFlushAracha": "tonnes of first-flush (ichibancha) aracha",
+		"pluckedHa": "hectares actually plucked (摘採実面積)",
+		"cultivatedHa": "hectares of tea fields (栽培面積)"
+	},
+	"notes": [
+		"National aracha totals in main-prefecture survey years are MAFF estimates; 2020 was an all-prefecture survey year.",
+		"Survey coverage varies. In 2020 MAFF surveyed 47 prefectures and published numeric aracha output for 37. Eight entries show x and two show a dash. Missing output must not be counted as zero.",
+		"Long-run national figures exclude Okinawa from 1944 to 1973 and include Amami Oshima from 1955, per MAFF table notes.",
+		"For crop years affected by nuclear-disaster shipping restrictions, including 2011, the national figure is the sum of main prefectures rather than a national estimate, per MAFF long-run table note 7."
+	],
+	"national": [
+		{
+			"year": 1926,
+			"aracha": 35225.2,
+			"cultivatedHa": 44100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1927,
+			"aracha": 36966.9,
+			"cultivatedHa": 42900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1928,
+			"aracha": 39087.3,
+			"cultivatedHa": 42800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1929,
+			"aracha": 39392.5,
+			"cultivatedHa": 42500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1930,
+			"aracha": 38646.9,
+			"cultivatedHa": 37800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1931,
+			"aracha": 38305.4,
+			"cultivatedHa": 37800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1932,
+			"aracha": 40410,
+			"cultivatedHa": 38000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1933,
+			"aracha": 43487.2,
+			"cultivatedHa": 38200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1934,
+			"aracha": 44204,
+			"cultivatedHa": 38600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1935,
+			"aracha": 45630.6,
+			"cultivatedHa": 39000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1936,
+			"aracha": 47943.5,
+			"cultivatedHa": 39400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1937,
+			"aracha": 53912.6,
+			"cultivatedHa": 39800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1938,
+			"aracha": 54717,
+			"cultivatedHa": 39800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1939,
+			"aracha": 57469.6,
+			"cultivatedHa": 40000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1940,
+			"aracha": 58232.4,
+			"cultivatedHa": 40700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1941,
+			"aracha": 61907,
+			"cultivatedHa": 38900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1942,
+			"aracha": 61028,
+			"cultivatedHa": 36100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1943,
+			"aracha": 56470.4,
+			"cultivatedHa": 34200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1944,
+			"aracha": 47074.4,
+			"cultivatedHa": 31300,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1945,
+			"aracha": 23650.8,
+			"cultivatedHa": 26500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1946,
+			"aracha": 21418.3,
+			"cultivatedHa": 24400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1947,
+			"aracha": 22142.4,
+			"cultivatedHa": 24600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1948,
+			"aracha": 26022.4,
+			"cultivatedHa": 25500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1949,
+			"aracha": 32582.1,
+			"cultivatedHa": 26600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1950,
+			"aracha": 41725.6,
+			"cultivatedHa": 27400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1951,
+			"aracha": 44010.2,
+			"cultivatedHa": 28300,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1952,
+			"aracha": 57151.7,
+			"cultivatedHa": 30000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1953,
+			"aracha": 56462.7,
+			"cultivatedHa": 33200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1954,
+			"aracha": 67830.1,
+			"cultivatedHa": 35200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1955,
+			"aracha": 72854.2,
+			"cultivatedHa": 38600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1956,
+			"aracha": 70747.1,
+			"cultivatedHa": 42300,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1957,
+			"aracha": 72383.2,
+			"cultivatedHa": 44800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1958,
+			"aracha": 74588.4,
+			"cultivatedHa": 46800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1959,
+			"aracha": 79478.9,
+			"cultivatedHa": 47400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1960,
+			"aracha": 77566.3,
+			"cultivatedHa": 48500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1961,
+			"aracha": 81392,
+			"cultivatedHa": 48800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1962,
+			"aracha": 77456.9,
+			"cultivatedHa": 49100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1963,
+			"aracha": 81099.8,
+			"cultivatedHa": 48900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1964,
+			"aracha": 83280.1,
+			"cultivatedHa": 48700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1965,
+			"aracha": 77430.6,
+			"cultivatedHa": 48500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1966,
+			"aracha": 83150,
+			"cultivatedHa": 48400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1967,
+			"aracha": 83143.6,
+			"cultivatedHa": 48500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1968,
+			"aracha": 84971.5,
+			"cultivatedHa": 48900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1969,
+			"aracha": 89604.3,
+			"cultivatedHa": 49700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1970,
+			"aracha": 91198.2,
+			"cultivatedHa": 51600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1971,
+			"aracha": 92911.4,
+			"cultivatedHa": 53900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1972,
+			"aracha": 94999.5,
+			"cultivatedHa": 55500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1973,
+			"aracha": 101181.3,
+			"cultivatedHa": 57300,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1974,
+			"aracha": 95237.7,
+			"cultivatedHa": 58400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1975,
+			"aracha": 105449,
+			"cultivatedHa": 59200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1976,
+			"aracha": 100098,
+			"cultivatedHa": 59600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1977,
+			"aracha": 102301,
+			"cultivatedHa": 59700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1978,
+			"aracha": 104738,
+			"cultivatedHa": 60000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1979,
+			"aracha": 98000,
+			"cultivatedHa": 60700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1980,
+			"aracha": 102300,
+			"cultivatedHa": 61000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1981,
+			"aracha": 102300,
+			"cultivatedHa": 61000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1982,
+			"aracha": 98500,
+			"cultivatedHa": 61000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1983,
+			"aracha": 102700,
+			"cultivatedHa": 61000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1984,
+			"aracha": 92500,
+			"cultivatedHa": 60800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1985,
+			"aracha": 95500,
+			"cultivatedHa": 60600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1986,
+			"aracha": 93600,
+			"cultivatedHa": 60200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1987,
+			"aracha": 96300,
+			"cultivatedHa": 59900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1988,
+			"aracha": 89800,
+			"cultivatedHa": 59600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1989,
+			"aracha": 90500,
+			"cultivatedHa": 59000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1990,
+			"aracha": 89900,
+			"cultivatedHa": 58500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1991,
+			"aracha": 87800,
+			"cultivatedHa": 57600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1992,
+			"aracha": 92100,
+			"cultivatedHa": 56700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1993,
+			"aracha": 92100,
+			"cultivatedHa": 55700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1994,
+			"aracha": 81800,
+			"cultivatedHa": 54500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1995,
+			"aracha": 80400,
+			"cultivatedHa": 53700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1996,
+			"aracha": 88600,
+			"cultivatedHa": 52700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1997,
+			"aracha": 87100,
+			"cultivatedHa": 51800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1998,
+			"aracha": 78700,
+			"cultivatedHa": 51200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 1999,
+			"aracha": 88500,
+			"cultivatedHa": 50700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2000,
+			"aracha": 84700,
+			"cultivatedHa": 50400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2001,
+			"aracha": 84500,
+			"cultivatedHa": 50100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2002,
+			"aracha": 84200,
+			"cultivatedHa": 49700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2003,
+			"aracha": 91900,
+			"cultivatedHa": 49500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2004,
+			"aracha": 100700,
+			"cultivatedHa": 49100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2005,
+			"aracha": 100000,
+			"cultivatedHa": 48700,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2006,
+			"aracha": 91800,
+			"cultivatedHa": 48500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2007,
+			"aracha": 94100,
+			"cultivatedHa": 48200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2008,
+			"aracha": 95500,
+			"cultivatedHa": 48000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2009,
+			"aracha": 86000,
+			"cultivatedHa": 47300,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2010,
+			"aracha": 85000,
+			"cultivatedHa": 46800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2011,
+			"aracha": 82100,
+			"cultivatedHa": 46200,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2012,
+			"aracha": 85900,
+			"cultivatedHa": 45900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2013,
+			"aracha": 84800,
+			"cultivatedHa": 45400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2014,
+			"aracha": 83600,
+			"cultivatedHa": 44800,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2015,
+			"aracha": 79500,
+			"cultivatedHa": 44000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 76400
+		},
+		{
+			"year": 2016,
+			"aracha": 80200,
+			"cultivatedHa": 43100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 77100
+		},
+		{
+			"year": 2017,
+			"aracha": 82000,
+			"cultivatedHa": 42400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 78800
+		},
+		{
+			"year": 2018,
+			"aracha": 86300,
+			"cultivatedHa": 41500,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 81500
+		},
+		{
+			"year": 2019,
+			"aracha": 81700,
+			"cultivatedHa": 40600,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 76500
+		},
+		{
+			"year": 2020,
+			"aracha": 69800,
+			"cultivatedHa": 39100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": 27500,
+			"mainPrefectureTotal": null
+		},
+		{
+			"year": 2021,
+			"aracha": 78100,
+			"cultivatedHa": 38000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 70700
+		},
+		{
+			"year": 2022,
+			"aracha": 77200,
+			"cultivatedHa": 36900,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 69900
+		},
+		{
+			"year": 2023,
+			"aracha": 75200,
+			"cultivatedHa": 36000,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 68000
+		},
+		{
+			"year": 2024,
+			"aracha": 73900,
+			"cultivatedHa": 35100,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 66900
+		},
+		{
+			"year": 2025,
+			"aracha": 75100,
+			"cultivatedHa": 33400,
+			"cultivatedAreaSource": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"firstFlushAracha": null,
+			"mainPrefectureTotal": 68000
+		}
+	],
+	"prefectures": [
+		{
+			"year": 2015,
+			"prefecture": "shizuoka",
+			"aracha": 31800,
+			"firstFlushAracha": 12600,
+			"pluckedHa": 16300,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 40
+		},
+		{
+			"year": 2015,
+			"prefecture": "kagoshima",
+			"aracha": 22700,
+			"firstFlushAracha": 7570,
+			"pluckedHa": 8020,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 28.6
+		},
+		{
+			"year": 2015,
+			"prefecture": "mie",
+			"aracha": 6830,
+			"firstFlushAracha": 3260,
+			"pluckedHa": 2830,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 8.6
+		},
+		{
+			"year": 2015,
+			"prefecture": "miyazaki",
+			"aracha": 3620,
+			"firstFlushAracha": 1370,
+			"pluckedHa": 1230,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.6
+		},
+		{
+			"year": 2015,
+			"prefecture": "kyoto",
+			"aracha": 3190,
+			"firstFlushAracha": 1550,
+			"pluckedHa": 1410,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 4
+		},
+		{
+			"year": 2015,
+			"prefecture": "fukuoka",
+			"aracha": 1940,
+			"firstFlushAracha": 1150,
+			"pluckedHa": 1440,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.4
+		},
+		{
+			"year": 2015,
+			"prefecture": "nara",
+			"aracha": 1700,
+			"firstFlushAracha": 1030,
+			"pluckedHa": 648,
+			"name": "Nara",
+			"nameJa": "奈良",
+			"shareOfNationalPct": 2.1
+		},
+		{
+			"year": 2015,
+			"prefecture": "kumamoto",
+			"aracha": 1140,
+			"firstFlushAracha": 667,
+			"pluckedHa": 1140,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.4
+		},
+		{
+			"year": 2015,
+			"prefecture": "saga",
+			"aracha": 1240,
+			"firstFlushAracha": 671,
+			"pluckedHa": 802,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2015,
+			"prefecture": "saitama",
+			"aracha": 598,
+			"firstFlushAracha": 464,
+			"pluckedHa": 652,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2015,
+			"prefecture": "aichi",
+			"aracha": 887,
+			"firstFlushAracha": 624,
+			"pluckedHa": 495,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2015,
+			"prefecture": "nagasaki",
+			"aracha": 709,
+			"firstFlushAracha": 420,
+			"pluckedHa": 625,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 0.9
+		},
+		{
+			"year": 2016,
+			"prefecture": "shizuoka",
+			"aracha": 30700,
+			"firstFlushAracha": 12100,
+			"pluckedHa": 15900,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 38.3
+		},
+		{
+			"year": 2016,
+			"prefecture": "kagoshima",
+			"aracha": 24600,
+			"firstFlushAracha": 7440,
+			"pluckedHa": 7890,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 30.7
+		},
+		{
+			"year": 2016,
+			"prefecture": "mie",
+			"aracha": 6370,
+			"firstFlushAracha": 2870,
+			"pluckedHa": 2780,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 7.9
+		},
+		{
+			"year": 2016,
+			"prefecture": "miyazaki",
+			"aracha": 3760,
+			"firstFlushAracha": 1210,
+			"pluckedHa": 1220,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.7
+		},
+		{
+			"year": 2016,
+			"prefecture": "kyoto",
+			"aracha": 3190,
+			"firstFlushAracha": 1560,
+			"pluckedHa": 1420,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 4
+		},
+		{
+			"year": 2016,
+			"prefecture": "fukuoka",
+			"aracha": 1870,
+			"firstFlushAracha": 1080,
+			"pluckedHa": 1460,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.3
+		},
+		{
+			"year": 2016,
+			"prefecture": "nara",
+			"aracha": 1720,
+			"firstFlushAracha": 994,
+			"pluckedHa": 637,
+			"name": "Nara",
+			"nameJa": "奈良",
+			"shareOfNationalPct": 2.1
+		},
+		{
+			"year": 2016,
+			"prefecture": "kumamoto",
+			"aracha": 1280,
+			"firstFlushAracha": 687,
+			"pluckedHa": 1070,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2016,
+			"prefecture": "saga",
+			"aracha": 1240,
+			"firstFlushAracha": 654,
+			"pluckedHa": 774,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.5
+		},
+		{
+			"year": 2016,
+			"prefecture": "saitama",
+			"aracha": 652,
+			"firstFlushAracha": 520,
+			"pluckedHa": 687,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2016,
+			"prefecture": "aichi",
+			"aracha": 914,
+			"firstFlushAracha": 546,
+			"pluckedHa": 488,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2016,
+			"prefecture": "nagasaki",
+			"aracha": 775,
+			"firstFlushAracha": 455,
+			"pluckedHa": 623,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 1
+		},
+		{
+			"year": 2017,
+			"prefecture": "shizuoka",
+			"aracha": 30800,
+			"firstFlushAracha": 11000,
+			"pluckedHa": 15600,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 37.6
+		},
+		{
+			"year": 2017,
+			"prefecture": "kagoshima",
+			"aracha": 26600,
+			"firstFlushAracha": 7880,
+			"pluckedHa": 7930,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 32.4
+		},
+		{
+			"year": 2017,
+			"prefecture": "mie",
+			"aracha": 6130,
+			"firstFlushAracha": 2560,
+			"pluckedHa": 2720,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 7.5
+		},
+		{
+			"year": 2017,
+			"prefecture": "miyazaki",
+			"aracha": 3770,
+			"firstFlushAracha": 1310,
+			"pluckedHa": 1210,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.6
+		},
+		{
+			"year": 2017,
+			"prefecture": "kyoto",
+			"aracha": 3160,
+			"firstFlushAracha": 1460,
+			"pluckedHa": 1410,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.9
+		},
+		{
+			"year": 2017,
+			"prefecture": "fukuoka",
+			"aracha": 1920,
+			"firstFlushAracha": 1010,
+			"pluckedHa": 1440,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.3
+		},
+		{
+			"year": 2017,
+			"prefecture": "nara",
+			"aracha": 1710,
+			"firstFlushAracha": 1010,
+			"pluckedHa": 642,
+			"name": "Nara",
+			"nameJa": "奈良",
+			"shareOfNationalPct": 2.1
+		},
+		{
+			"year": 2017,
+			"prefecture": "kumamoto",
+			"aracha": 1290,
+			"firstFlushAracha": 605,
+			"pluckedHa": 1030,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2017,
+			"prefecture": "saga",
+			"aracha": 1170,
+			"firstFlushAracha": 623,
+			"pluckedHa": 766,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.4
+		},
+		{
+			"year": 2017,
+			"prefecture": "saitama",
+			"aracha": 698,
+			"firstFlushAracha": 457,
+			"pluckedHa": 674,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 0.9
+		},
+		{
+			"year": 2017,
+			"prefecture": "aichi",
+			"aracha": 880,
+			"firstFlushAracha": 526,
+			"pluckedHa": 478,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2017,
+			"prefecture": "nagasaki",
+			"aracha": 718,
+			"firstFlushAracha": 426,
+			"pluckedHa": 596,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 0.9
+		},
+		{
+			"year": 2018,
+			"prefecture": "shizuoka",
+			"aracha": 33400,
+			"firstFlushAracha": 12700,
+			"pluckedHa": 15100,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 38.7
+		},
+		{
+			"year": 2018,
+			"prefecture": "kagoshima",
+			"aracha": 28100,
+			"firstFlushAracha": 8770,
+			"pluckedHa": 7990,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 32.6
+		},
+		{
+			"year": 2018,
+			"prefecture": "mie",
+			"aracha": 6240,
+			"firstFlushAracha": 2790,
+			"pluckedHa": 2690,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 7.2
+		},
+		{
+			"year": 2018,
+			"prefecture": "miyazaki",
+			"aracha": 3800,
+			"firstFlushAracha": 1260,
+			"pluckedHa": 1190,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.4
+		},
+		{
+			"year": 2018,
+			"prefecture": "kyoto",
+			"aracha": 3070,
+			"firstFlushAracha": 1420,
+			"pluckedHa": 1400,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.6
+		},
+		{
+			"year": 2018,
+			"prefecture": "fukuoka",
+			"aracha": 1890,
+			"firstFlushAracha": 951,
+			"pluckedHa": 1440,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.2
+		},
+		{
+			"year": 2018,
+			"prefecture": "kumamoto",
+			"aracha": 1260,
+			"firstFlushAracha": 594,
+			"pluckedHa": 1020,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.5
+		},
+		{
+			"year": 2018,
+			"prefecture": "saga",
+			"aracha": 1270,
+			"firstFlushAracha": 602,
+			"pluckedHa": 723,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.5
+		},
+		{
+			"year": 2018,
+			"prefecture": "saitama",
+			"aracha": 898,
+			"firstFlushAracha": 477,
+			"pluckedHa": 657,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1
+		},
+		{
+			"year": 2018,
+			"prefecture": "aichi",
+			"aracha": 863,
+			"firstFlushAracha": 542,
+			"pluckedHa": 468,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1
+		},
+		{
+			"year": 2018,
+			"prefecture": "nagasaki",
+			"aracha": 733,
+			"firstFlushAracha": 396,
+			"pluckedHa": 578,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2019,
+			"prefecture": "shizuoka",
+			"aracha": 29500,
+			"firstFlushAracha": 11000,
+			"pluckedHa": 14400,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 36.1
+		},
+		{
+			"year": 2019,
+			"prefecture": "kagoshima",
+			"aracha": 28000,
+			"firstFlushAracha": 8270,
+			"pluckedHa": 7960,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 34.3
+		},
+		{
+			"year": 2019,
+			"prefecture": "mie",
+			"aracha": 5910,
+			"firstFlushAracha": 2480,
+			"pluckedHa": 2620,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 7.2
+		},
+		{
+			"year": 2019,
+			"prefecture": "miyazaki",
+			"aracha": 3510,
+			"firstFlushAracha": 1250,
+			"pluckedHa": 1160,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.3
+		},
+		{
+			"year": 2019,
+			"prefecture": "kyoto",
+			"aracha": 2900,
+			"firstFlushAracha": 1310,
+			"pluckedHa": 1400,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.5
+		},
+		{
+			"year": 2019,
+			"prefecture": "fukuoka",
+			"aracha": 1780,
+			"firstFlushAracha": 957,
+			"pluckedHa": 1490,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.2
+		},
+		{
+			"year": 2019,
+			"prefecture": "kumamoto",
+			"aracha": 1270,
+			"firstFlushAracha": 600,
+			"pluckedHa": 980,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2019,
+			"prefecture": "saga",
+			"aracha": 1240,
+			"firstFlushAracha": 574,
+			"pluckedHa": 679,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.5
+		},
+		{
+			"year": 2019,
+			"prefecture": "saitama",
+			"aracha": 881,
+			"firstFlushAracha": 449,
+			"pluckedHa": 629,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2019,
+			"prefecture": "aichi",
+			"aracha": 832,
+			"firstFlushAracha": 504,
+			"pluckedHa": 463,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1
+		},
+		{
+			"year": 2019,
+			"prefecture": "nagasaki",
+			"aracha": 693,
+			"firstFlushAracha": 373,
+			"pluckedHa": 559,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2020,
+			"prefecture": "shizuoka",
+			"aracha": 25200,
+			"firstFlushAracha": 9420,
+			"pluckedHa": 13700,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 36.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "kagoshima",
+			"aracha": 23900,
+			"firstFlushAracha": 8010,
+			"pluckedHa": 7970,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 34.2
+		},
+		{
+			"year": 2020,
+			"prefecture": "mie",
+			"aracha": 5080,
+			"firstFlushAracha": 2090,
+			"pluckedHa": 2520,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 7.3
+		},
+		{
+			"year": 2020,
+			"prefecture": "miyazaki",
+			"aracha": 3060,
+			"firstFlushAracha": 1090,
+			"pluckedHa": 1080,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 4.4
+		},
+		{
+			"year": 2020,
+			"prefecture": "kyoto",
+			"aracha": 2360,
+			"firstFlushAracha": 1250,
+			"pluckedHa": 1390,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.4
+		},
+		{
+			"year": 2020,
+			"prefecture": "fukuoka",
+			"aracha": 1600,
+			"firstFlushAracha": 865,
+			"pluckedHa": 1480,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.3
+		},
+		{
+			"year": 2020,
+			"prefecture": "nara",
+			"aracha": 1490,
+			"firstFlushAracha": 950,
+			"pluckedHa": 585,
+			"name": "Nara",
+			"nameJa": "奈良",
+			"shareOfNationalPct": 2.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "kumamoto",
+			"aracha": 1120,
+			"firstFlushAracha": 594,
+			"pluckedHa": 950,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2020,
+			"prefecture": "saga",
+			"aracha": 1140,
+			"firstFlushAracha": 533,
+			"pluckedHa": 635,
+			"name": "Saga",
+			"nameJa": "佐賀",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2020,
+			"prefecture": "saitama",
+			"aracha": 754,
+			"firstFlushAracha": 440,
+			"pluckedHa": 610,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "aichi",
+			"aracha": 744,
+			"firstFlushAracha": 454,
+			"pluckedHa": 425,
+			"name": "Aichi",
+			"nameJa": "愛知",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "nagasaki",
+			"aracha": 578,
+			"firstFlushAracha": 322,
+			"pluckedHa": 510,
+			"name": "Nagasaki",
+			"nameJa": "長崎",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2020,
+			"prefecture": "shiga",
+			"aracha": 549,
+			"firstFlushAracha": 218,
+			"pluckedHa": 339,
+			"name": "Shiga",
+			"nameJa": "滋賀",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2020,
+			"prefecture": "oita",
+			"aracha": 549,
+			"firstFlushAracha": 286,
+			"pluckedHa": 438,
+			"name": "Oita",
+			"nameJa": "大分",
+			"shareOfNationalPct": 0.8
+		},
+		{
+			"year": 2020,
+			"prefecture": "gifu",
+			"aracha": 470,
+			"firstFlushAracha": 269,
+			"pluckedHa": 457,
+			"name": "Gifu",
+			"nameJa": "岐阜",
+			"shareOfNationalPct": 0.7
+		},
+		{
+			"year": 2020,
+			"prefecture": "ibaraki",
+			"aracha": 260,
+			"firstFlushAracha": 109,
+			"pluckedHa": 156,
+			"name": "Ibaraki",
+			"nameJa": "茨城",
+			"shareOfNationalPct": 0.4
+		},
+		{
+			"year": 2020,
+			"prefecture": "kochi",
+			"aracha": 168,
+			"firstFlushAracha": 85,
+			"pluckedHa": 188,
+			"name": "Kochi",
+			"nameJa": "高知",
+			"shareOfNationalPct": 0.2
+		},
+		{
+			"year": 2020,
+			"prefecture": "kanagawa",
+			"aracha": 146,
+			"firstFlushAracha": 90,
+			"pluckedHa": 131,
+			"name": "Kanagawa",
+			"nameJa": "神奈川",
+			"shareOfNationalPct": 0.2
+		},
+		{
+			"year": 2020,
+			"prefecture": "tokushima",
+			"aracha": 118,
+			"firstFlushAracha": 90,
+			"pluckedHa": 188,
+			"name": "Tokushima",
+			"nameJa": "徳島",
+			"shareOfNationalPct": 0.2
+		},
+		{
+			"year": 2020,
+			"prefecture": "shimane",
+			"aracha": 115,
+			"firstFlushAracha": 40,
+			"pluckedHa": 69,
+			"name": "Shimane",
+			"nameJa": "島根",
+			"shareOfNationalPct": 0.2
+		},
+		{
+			"year": 2020,
+			"prefecture": "yamaguchi",
+			"aracha": 72,
+			"firstFlushAracha": 26,
+			"pluckedHa": 41,
+			"name": "Yamaguchi",
+			"nameJa": "山口",
+			"shareOfNationalPct": 0.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "okayama",
+			"aracha": 51,
+			"firstFlushAracha": 25,
+			"pluckedHa": 40,
+			"name": "Okayama",
+			"nameJa": "岡山",
+			"shareOfNationalPct": 0.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "ehime",
+			"aracha": 44,
+			"firstFlushAracha": 38,
+			"pluckedHa": 75,
+			"name": "Ehime",
+			"nameJa": "愛媛",
+			"shareOfNationalPct": 0.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "hyogo",
+			"aracha": 42,
+			"firstFlushAracha": 21,
+			"pluckedHa": 41,
+			"name": "Hyogo",
+			"nameJa": "兵庫",
+			"shareOfNationalPct": 0.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "tokyo",
+			"aracha": 41,
+			"firstFlushAracha": 30,
+			"pluckedHa": 43,
+			"name": "Tokyo",
+			"nameJa": "東京",
+			"shareOfNationalPct": 0.1
+		},
+		{
+			"year": 2020,
+			"prefecture": "yamanashi",
+			"aracha": 31,
+			"firstFlushAracha": 27,
+			"pluckedHa": 51,
+			"name": "Yamanashi",
+			"nameJa": "山梨",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "okinawa",
+			"aracha": 24,
+			"firstFlushAracha": 8,
+			"pluckedHa": 15,
+			"name": "Okinawa",
+			"nameJa": "沖縄",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "tottori",
+			"aracha": 20,
+			"firstFlushAracha": 6,
+			"pluckedHa": 8,
+			"name": "Tottori",
+			"nameJa": "鳥取",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "chiba",
+			"aracha": 18,
+			"firstFlushAracha": 15,
+			"pluckedHa": 22,
+			"name": "Chiba",
+			"nameJa": "千葉",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "nagano",
+			"aracha": 13,
+			"firstFlushAracha": 13,
+			"pluckedHa": 24,
+			"name": "Nagano",
+			"nameJa": "長野",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "hiroshima",
+			"aracha": 10,
+			"firstFlushAracha": 5,
+			"pluckedHa": 7,
+			"name": "Hiroshima",
+			"nameJa": "広島",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "wakayama",
+			"aracha": 8,
+			"firstFlushAracha": 7,
+			"pluckedHa": 16,
+			"name": "Wakayama",
+			"nameJa": "和歌山",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "niigata",
+			"aracha": 8,
+			"firstFlushAracha": 5,
+			"pluckedHa": 13,
+			"name": "Niigata",
+			"nameJa": "新潟",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "tochigi",
+			"aracha": 5,
+			"firstFlushAracha": 3,
+			"pluckedHa": 6,
+			"name": "Tochigi",
+			"nameJa": "栃木",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "miyagi",
+			"aracha": 1,
+			"firstFlushAracha": 1,
+			"pluckedHa": 2,
+			"name": "Miyagi",
+			"nameJa": "宮城",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "ishikawa",
+			"aracha": 1,
+			"firstFlushAracha": 1,
+			"pluckedHa": 4,
+			"name": "Ishikawa",
+			"nameJa": "石川",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2020,
+			"prefecture": "fukui",
+			"aracha": 0,
+			"firstFlushAracha": 0,
+			"pluckedHa": 1,
+			"name": "Fukui",
+			"nameJa": "福井",
+			"shareOfNationalPct": 0
+		},
+		{
+			"year": 2021,
+			"prefecture": "shizuoka",
+			"aracha": 29700,
+			"firstFlushAracha": 9680,
+			"pluckedHa": 13000,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 38
+		},
+		{
+			"year": 2021,
+			"prefecture": "kagoshima",
+			"aracha": 26500,
+			"firstFlushAracha": 7950,
+			"pluckedHa": 7960,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 33.9
+		},
+		{
+			"year": 2021,
+			"prefecture": "mie",
+			"aracha": 5360,
+			"firstFlushAracha": 1980,
+			"pluckedHa": 2400,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 6.9
+		},
+		{
+			"year": 2021,
+			"prefecture": "miyazaki",
+			"aracha": 3050,
+			"firstFlushAracha": 1000,
+			"pluckedHa": 1060,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 3.9
+		},
+		{
+			"year": 2021,
+			"prefecture": "kyoto",
+			"aracha": 2450,
+			"firstFlushAracha": 1060,
+			"pluckedHa": 1370,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.1
+		},
+		{
+			"year": 2021,
+			"prefecture": "fukuoka",
+			"aracha": 1650,
+			"firstFlushAracha": 888,
+			"pluckedHa": 1450,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.1
+		},
+		{
+			"year": 2021,
+			"prefecture": "kumamoto",
+			"aracha": 1280,
+			"firstFlushAracha": 669,
+			"pluckedHa": 920,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2021,
+			"prefecture": "saitama",
+			"aracha": 728,
+			"firstFlushAracha": 381,
+			"pluckedHa": 595,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 0.9
+		},
+		{
+			"year": 2022,
+			"prefecture": "shizuoka",
+			"aracha": 28600,
+			"firstFlushAracha": 10500,
+			"pluckedHa": 12300,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 37
+		},
+		{
+			"year": 2022,
+			"prefecture": "kagoshima",
+			"aracha": 26700,
+			"firstFlushAracha": 8140,
+			"pluckedHa": 7900,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 34.6
+		},
+		{
+			"year": 2022,
+			"prefecture": "mie",
+			"aracha": 5250,
+			"firstFlushAracha": 2370,
+			"pluckedHa": 2320,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 6.8
+		},
+		{
+			"year": 2022,
+			"prefecture": "miyazaki",
+			"aracha": 3000,
+			"firstFlushAracha": 1030,
+			"pluckedHa": 1050,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 3.9
+		},
+		{
+			"year": 2022,
+			"prefecture": "kyoto",
+			"aracha": 2600,
+			"firstFlushAracha": 1160,
+			"pluckedHa": 1400,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.4
+		},
+		{
+			"year": 2022,
+			"prefecture": "fukuoka",
+			"aracha": 1750,
+			"firstFlushAracha": 893,
+			"pluckedHa": 1440,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.3
+		},
+		{
+			"year": 2022,
+			"prefecture": "kumamoto",
+			"aracha": 1290,
+			"firstFlushAracha": 675,
+			"pluckedHa": 900,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.7
+		},
+		{
+			"year": 2022,
+			"prefecture": "saitama",
+			"aracha": 729,
+			"firstFlushAracha": 418,
+			"pluckedHa": 536,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 0.9
+		},
+		{
+			"year": 2023,
+			"prefecture": "shizuoka",
+			"aracha": 27200,
+			"firstFlushAracha": 9060,
+			"pluckedHa": 11800,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 36.2
+		},
+		{
+			"year": 2023,
+			"prefecture": "kagoshima",
+			"aracha": 26100,
+			"firstFlushAracha": 8440,
+			"pluckedHa": 7810,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 34.7
+		},
+		{
+			"year": 2023,
+			"prefecture": "mie",
+			"aracha": 5220,
+			"firstFlushAracha": 1960,
+			"pluckedHa": 2280,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 6.9
+		},
+		{
+			"year": 2023,
+			"prefecture": "miyazaki",
+			"aracha": 2940,
+			"firstFlushAracha": 970,
+			"pluckedHa": 1030,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 3.9
+		},
+		{
+			"year": 2023,
+			"prefecture": "kyoto",
+			"aracha": 2640,
+			"firstFlushAracha": 1110,
+			"pluckedHa": 1400,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.5
+		},
+		{
+			"year": 2023,
+			"prefecture": "fukuoka",
+			"aracha": 1750,
+			"firstFlushAracha": 901,
+			"pluckedHa": 1430,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.3
+		},
+		{
+			"year": 2023,
+			"prefecture": "kumamoto",
+			"aracha": 1320,
+			"firstFlushAracha": 622,
+			"pluckedHa": 870,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.8
+		},
+		{
+			"year": 2023,
+			"prefecture": "saitama",
+			"aracha": 793,
+			"firstFlushAracha": 428,
+			"pluckedHa": 543,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2024,
+			"prefecture": "shizuoka",
+			"aracha": 25800,
+			"firstFlushAracha": 10000,
+			"pluckedHa": 11600,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 34.9
+		},
+		{
+			"year": 2024,
+			"prefecture": "kagoshima",
+			"aracha": 27000,
+			"firstFlushAracha": 8450,
+			"pluckedHa": 7790,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 36.5
+		},
+		{
+			"year": 2024,
+			"prefecture": "mie",
+			"aracha": 5020,
+			"firstFlushAracha": 2120,
+			"pluckedHa": 2280,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 6.8
+		},
+		{
+			"year": 2024,
+			"prefecture": "miyazaki",
+			"aracha": 2640,
+			"firstFlushAracha": 973,
+			"pluckedHa": 1000,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 3.6
+		},
+		{
+			"year": 2024,
+			"prefecture": "kyoto",
+			"aracha": 2780,
+			"firstFlushAracha": 1320,
+			"pluckedHa": 1300,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3.8
+		},
+		{
+			"year": 2024,
+			"prefecture": "fukuoka",
+			"aracha": 1650,
+			"firstFlushAracha": 970,
+			"pluckedHa": 1420,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.2
+		},
+		{
+			"year": 2024,
+			"prefecture": "kumamoto",
+			"aracha": 1200,
+			"firstFlushAracha": 626,
+			"pluckedHa": 799,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.6
+		},
+		{
+			"year": 2024,
+			"prefecture": "saitama",
+			"aracha": 838,
+			"firstFlushAracha": 450,
+			"pluckedHa": 547,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1.1
+		},
+		{
+			"year": 2025,
+			"prefecture": "shizuoka",
+			"aracha": 24100,
+			"firstFlushAracha": 8120,
+			"pluckedHa": 10500,
+			"name": "Shizuoka",
+			"nameJa": "静岡",
+			"shareOfNationalPct": 32.1
+		},
+		{
+			"year": 2025,
+			"prefecture": "kagoshima",
+			"aracha": 30000,
+			"firstFlushAracha": 8440,
+			"pluckedHa": 7670,
+			"name": "Kagoshima",
+			"nameJa": "鹿児島",
+			"shareOfNationalPct": 39.9
+		},
+		{
+			"year": 2025,
+			"prefecture": "mie",
+			"aracha": 4860,
+			"firstFlushAracha": 1940,
+			"pluckedHa": 2280,
+			"name": "Mie",
+			"nameJa": "三重",
+			"shareOfNationalPct": 6.5
+		},
+		{
+			"year": 2025,
+			"prefecture": "miyazaki",
+			"aracha": 2880,
+			"firstFlushAracha": 817,
+			"pluckedHa": 950,
+			"name": "Miyazaki",
+			"nameJa": "宮崎",
+			"shareOfNationalPct": 3.8
+		},
+		{
+			"year": 2025,
+			"prefecture": "kyoto",
+			"aracha": 2280,
+			"firstFlushAracha": 1070,
+			"pluckedHa": 1310,
+			"name": "Kyoto",
+			"nameJa": "京都",
+			"shareOfNationalPct": 3
+		},
+		{
+			"year": 2025,
+			"prefecture": "fukuoka",
+			"aracha": 1850,
+			"firstFlushAracha": 849,
+			"pluckedHa": 1390,
+			"name": "Fukuoka",
+			"nameJa": "福岡",
+			"shareOfNationalPct": 2.5
+		},
+		{
+			"year": 2025,
+			"prefecture": "kumamoto",
+			"aracha": 1140,
+			"firstFlushAracha": 501,
+			"pluckedHa": 755,
+			"name": "Kumamoto",
+			"nameJa": "熊本",
+			"shareOfNationalPct": 1.5
+		},
+		{
+			"year": 2025,
+			"prefecture": "saitama",
+			"aracha": 921,
+			"firstFlushAracha": 460,
+			"pluckedHa": 550,
+			"name": "Saitama",
+			"nameJa": "埼玉",
+			"shareOfNationalPct": 1.2
+		}
+	],
+	"cultivatedArea": [
+		{
+			"year": 2015,
+			"prefecture": "shizuoka",
+			"hectares": 17800,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Shizuoka"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kagoshima",
+			"hectares": 8610,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kagoshima"
+		},
+		{
+			"year": 2015,
+			"prefecture": "mie",
+			"hectares": 3040,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Mie"
+		},
+		{
+			"year": 2015,
+			"prefecture": "miyazaki",
+			"hectares": 1450,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Miyazaki"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kyoto",
+			"hectares": 1580,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kyoto"
+		},
+		{
+			"year": 2015,
+			"prefecture": "fukuoka",
+			"hectares": 1560,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Fukuoka"
+		},
+		{
+			"year": 2015,
+			"prefecture": "nara",
+			"hectares": 726,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Nara"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kumamoto",
+			"hectares": 1420,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kumamoto"
+		},
+		{
+			"year": 2015,
+			"prefecture": "saga",
+			"hectares": 891,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Saga"
+		},
+		{
+			"year": 2015,
+			"prefecture": "saitama",
+			"hectares": 890,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Saitama"
+		},
+		{
+			"year": 2015,
+			"prefecture": "aichi",
+			"hectares": 555,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Aichi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "nagasaki",
+			"hectares": 750,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Nagasaki"
+		},
+		{
+			"year": 2015,
+			"prefecture": "shiga",
+			"hectares": 617,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Shiga"
+		},
+		{
+			"year": 2015,
+			"prefecture": "oita",
+			"hectares": 451,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Oita"
+		},
+		{
+			"year": 2015,
+			"prefecture": "gifu",
+			"hectares": 806,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Gifu"
+		},
+		{
+			"year": 2015,
+			"prefecture": "ibaraki",
+			"hectares": 358,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Ibaraki"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kochi",
+			"hectares": 419,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kochi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kanagawa",
+			"hectares": 259,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kanagawa"
+		},
+		{
+			"year": 2015,
+			"prefecture": "tokushima",
+			"hectares": 254,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Tokushima"
+		},
+		{
+			"year": 2015,
+			"prefecture": "shimane",
+			"hectares": 194,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Shimane"
+		},
+		{
+			"year": 2015,
+			"prefecture": "yamaguchi",
+			"hectares": 80,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Yamaguchi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "okayama",
+			"hectares": 127,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Okayama"
+		},
+		{
+			"year": 2015,
+			"prefecture": "ehime",
+			"hectares": 132,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Ehime"
+		},
+		{
+			"year": 2015,
+			"prefecture": "hyogo",
+			"hectares": 127,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Hyogo"
+		},
+		{
+			"year": 2015,
+			"prefecture": "tokyo",
+			"hectares": 144,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Tokyo"
+		},
+		{
+			"year": 2015,
+			"prefecture": "yamanashi",
+			"hectares": 113,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Yamanashi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "okinawa",
+			"hectares": 31,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Okinawa"
+		},
+		{
+			"year": 2015,
+			"prefecture": "tottori",
+			"hectares": 10,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Tottori"
+		},
+		{
+			"year": 2015,
+			"prefecture": "chiba",
+			"hectares": 203,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Chiba"
+		},
+		{
+			"year": 2015,
+			"prefecture": "nagano",
+			"hectares": 75,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Nagano"
+		},
+		{
+			"year": 2015,
+			"prefecture": "hiroshima",
+			"hectares": 61,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Hiroshima"
+		},
+		{
+			"year": 2015,
+			"prefecture": "wakayama",
+			"hectares": 31,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Wakayama"
+		},
+		{
+			"year": 2015,
+			"prefecture": "niigata",
+			"hectares": 22,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Niigata"
+		},
+		{
+			"year": 2015,
+			"prefecture": "tochigi",
+			"hectares": 66,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Tochigi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "miyagi",
+			"hectares": 14,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Miyagi"
+		},
+		{
+			"year": 2015,
+			"prefecture": "ishikawa",
+			"hectares": 5,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Ishikawa"
+		},
+		{
+			"year": 2015,
+			"prefecture": "kagawa",
+			"hectares": 65,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Kagawa"
+		},
+		{
+			"year": 2015,
+			"prefecture": "gunma",
+			"hectares": 44,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Gunma"
+		},
+		{
+			"year": 2015,
+			"prefecture": "iwate",
+			"hectares": 3,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Iwate"
+		},
+		{
+			"year": 2015,
+			"prefecture": "fukui",
+			"hectares": 2,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Fukui"
+		},
+		{
+			"year": 2015,
+			"prefecture": "toyama",
+			"hectares": 2,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Toyama"
+		},
+		{
+			"year": 2015,
+			"prefecture": "fukushima",
+			"hectares": 1,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"name": "Fukushima"
+		},
+		{
+			"year": 2020,
+			"prefecture": "shizuoka",
+			"hectares": 15200,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Shizuoka"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kagoshima",
+			"hectares": 8360,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kagoshima"
+		},
+		{
+			"year": 2020,
+			"prefecture": "mie",
+			"hectares": 2710,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Mie"
+		},
+		{
+			"year": 2020,
+			"prefecture": "miyazaki",
+			"hectares": 1330,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Miyazaki"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kyoto",
+			"hectares": 1560,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kyoto"
+		},
+		{
+			"year": 2020,
+			"prefecture": "fukuoka",
+			"hectares": 1540,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Fukuoka"
+		},
+		{
+			"year": 2020,
+			"prefecture": "nara",
+			"hectares": 654,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Nara"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kumamoto",
+			"hectares": 1170,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kumamoto"
+		},
+		{
+			"year": 2020,
+			"prefecture": "saga",
+			"hectares": 705,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Saga"
+		},
+		{
+			"year": 2020,
+			"prefecture": "saitama",
+			"hectares": 825,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Saitama"
+		},
+		{
+			"year": 2020,
+			"prefecture": "aichi",
+			"hectares": 500,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Aichi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "nagasaki",
+			"hectares": 725,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Nagasaki"
+		},
+		{
+			"year": 2020,
+			"prefecture": "shiga",
+			"hectares": 545,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Shiga"
+		},
+		{
+			"year": 2020,
+			"prefecture": "oita",
+			"hectares": 471,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Oita"
+		},
+		{
+			"year": 2020,
+			"prefecture": "gifu",
+			"hectares": 592,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Gifu"
+		},
+		{
+			"year": 2020,
+			"prefecture": "ibaraki",
+			"hectares": 347,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Ibaraki"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kochi",
+			"hectares": 269,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kochi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kanagawa",
+			"hectares": 229,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kanagawa"
+		},
+		{
+			"year": 2020,
+			"prefecture": "tokushima",
+			"hectares": 217,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Tokushima"
+		},
+		{
+			"year": 2020,
+			"prefecture": "shimane",
+			"hectares": 182,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Shimane"
+		},
+		{
+			"year": 2020,
+			"prefecture": "yamaguchi",
+			"hectares": 70,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Yamaguchi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "okayama",
+			"hectares": 120,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Okayama"
+		},
+		{
+			"year": 2020,
+			"prefecture": "ehime",
+			"hectares": 121,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Ehime"
+		},
+		{
+			"year": 2020,
+			"prefecture": "hyogo",
+			"hectares": 83,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Hyogo"
+		},
+		{
+			"year": 2020,
+			"prefecture": "tokyo",
+			"hectares": 120,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Tokyo"
+		},
+		{
+			"year": 2020,
+			"prefecture": "yamanashi",
+			"hectares": 102,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Yamanashi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "okinawa",
+			"hectares": 24,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Okinawa"
+		},
+		{
+			"year": 2020,
+			"prefecture": "tottori",
+			"hectares": 10,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Tottori"
+		},
+		{
+			"year": 2020,
+			"prefecture": "chiba",
+			"hectares": 185,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Chiba"
+		},
+		{
+			"year": 2020,
+			"prefecture": "nagano",
+			"hectares": 52,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Nagano"
+		},
+		{
+			"year": 2020,
+			"prefecture": "hiroshima",
+			"hectares": 21,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Hiroshima"
+		},
+		{
+			"year": 2020,
+			"prefecture": "wakayama",
+			"hectares": 26,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Wakayama"
+		},
+		{
+			"year": 2020,
+			"prefecture": "niigata",
+			"hectares": 22,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Niigata"
+		},
+		{
+			"year": 2020,
+			"prefecture": "tochigi",
+			"hectares": 20,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Tochigi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "miyagi",
+			"hectares": 14,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Miyagi"
+		},
+		{
+			"year": 2020,
+			"prefecture": "ishikawa",
+			"hectares": 4,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Ishikawa"
+		},
+		{
+			"year": 2020,
+			"prefecture": "kagawa",
+			"hectares": 27,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Kagawa"
+		},
+		{
+			"year": 2020,
+			"prefecture": "gunma",
+			"hectares": 8,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Gunma"
+		},
+		{
+			"year": 2020,
+			"prefecture": "iwate",
+			"hectares": 3,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Iwate"
+		},
+		{
+			"year": 2020,
+			"prefecture": "fukui",
+			"hectares": 2,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Fukui"
+		},
+		{
+			"year": 2020,
+			"prefecture": "fukushima",
+			"hectares": 1,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"name": "Fukushima"
+		},
+		{
+			"year": 2024,
+			"prefecture": "shizuoka",
+			"hectares": 12800,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Shizuoka"
+		},
+		{
+			"year": 2024,
+			"prefecture": "kagoshima",
+			"hectares": 8150,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Kagoshima"
+		},
+		{
+			"year": 2024,
+			"prefecture": "mie",
+			"hectares": 2590,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Mie"
+		},
+		{
+			"year": 2024,
+			"prefecture": "miyazaki",
+			"hectares": 1160,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Miyazaki"
+		},
+		{
+			"year": 2024,
+			"prefecture": "kyoto",
+			"hectares": 1500,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Kyoto"
+		},
+		{
+			"year": 2024,
+			"prefecture": "fukuoka",
+			"hectares": 1480,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Fukuoka"
+		},
+		{
+			"year": 2024,
+			"prefecture": "kumamoto",
+			"hectares": 961,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Kumamoto"
+		},
+		{
+			"year": 2024,
+			"prefecture": "saitama",
+			"hectares": 719,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"name": "Saitama"
+		},
+		{
+			"year": 2025,
+			"prefecture": "shizuoka",
+			"hectares": 11600,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Shizuoka"
+		},
+		{
+			"year": 2025,
+			"prefecture": "kagoshima",
+			"hectares": 8040,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Kagoshima"
+		},
+		{
+			"year": 2025,
+			"prefecture": "mie",
+			"hectares": 2580,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Mie"
+		},
+		{
+			"year": 2025,
+			"prefecture": "miyazaki",
+			"hectares": 1110,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Miyazaki"
+		},
+		{
+			"year": 2025,
+			"prefecture": "kyoto",
+			"hectares": 1510,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Kyoto"
+		},
+		{
+			"year": 2025,
+			"prefecture": "fukuoka",
+			"hectares": 1450,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Fukuoka"
+		},
+		{
+			"year": 2025,
+			"prefecture": "kumamoto",
+			"hectares": 908,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Kumamoto"
+		},
+		{
+			"year": 2025,
+			"prefecture": "saitama",
+			"hectares": 690,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"name": "Saitama"
+		}
+	],
+	"firstPickingByPrefecture": [
+		{
+			"prefecture": "shizuoka",
+			"year": 2025,
+			"status": "historical",
+			"pluckedHa": 10500,
+			"freshKgPer10a": 380,
+			"freshTonnes": 39900,
+			"arachaTonnes": 8120,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0"
+		},
+		{
+			"prefecture": "shizuoka",
+			"year": 2026,
+			"status": "preliminary",
+			"pluckedHa": 10200,
+			"freshKgPer10a": 536,
+			"freshTonnes": 54700,
+			"arachaTonnes": 10700,
+			"source": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls"
+		},
+		{
+			"prefecture": "kagoshima",
+			"year": 2025,
+			"status": "historical",
+			"pluckedHa": 7670,
+			"freshKgPer10a": 589,
+			"freshTonnes": 45200,
+			"arachaTonnes": 8440,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0"
+		},
+		{
+			"prefecture": "kagoshima",
+			"year": 2026,
+			"status": "preliminary",
+			"pluckedHa": 7650,
+			"freshKgPer10a": 676,
+			"freshTonnes": 51700,
+			"arachaTonnes": 9610,
+			"source": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls"
+		},
+		{
+			"prefecture": "mie",
+			"year": 2025,
+			"status": "historical",
+			"pluckedHa": 2280,
+			"freshKgPer10a": 433,
+			"freshTonnes": 9880,
+			"arachaTonnes": 1940,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0"
+		},
+		{
+			"prefecture": "mie",
+			"year": 2026,
+			"status": "preliminary",
+			"pluckedHa": 2270,
+			"freshKgPer10a": 480,
+			"freshTonnes": 10900,
+			"arachaTonnes": 2150,
+			"source": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls"
+		},
+		{
+			"prefecture": "kyoto",
+			"year": 2025,
+			"status": "historical",
+			"pluckedHa": 1310,
+			"freshKgPer10a": 430,
+			"freshTonnes": 5630,
+			"arachaTonnes": 1070,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0"
+		},
+		{
+			"prefecture": "kyoto",
+			"year": 2026,
+			"status": "preliminary",
+			"pluckedHa": 1310,
+			"freshKgPer10a": 457,
+			"freshTonnes": 5990,
+			"arachaTonnes": 1130,
+			"source": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls"
+		},
+		{
+			"prefecture": "saitama",
+			"year": 2025,
+			"status": "historical",
+			"pluckedHa": 550,
+			"freshKgPer10a": 398,
+			"freshTonnes": 2190,
+			"arachaTonnes": 460,
+			"source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0"
+		},
+		{
+			"prefecture": "saitama",
+			"year": 2026,
+			"status": "preliminary",
+			"pluckedHa": 540,
+			"freshKgPer10a": 419,
+			"freshTonnes": 2260,
+			"arachaTonnes": 475,
+			"source": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls"
+		}
+	],
+	"springHarvest": {
+		"prefectures": ["Shizuoka", "Kagoshima", "Mie", "Kyoto", "Saitama"],
+		"source": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/pdf/syukaku_1tya_26.pdf#page=2",
+		"rows": [
+			{
+				"year": 2017,
+				"pluckedHa": 28200,
+				"freshKgPer10a": 414,
+				"freshTonnes": 116800,
+				"arachaTonnes": 23400,
+				"status": "historical"
+			},
+			{
+				"year": 2018,
+				"pluckedHa": 27800,
+				"freshKgPer10a": 472,
+				"freshTonnes": 131200,
+				"arachaTonnes": 26200,
+				"status": "historical"
+			},
+			{
+				"year": 2019,
+				"pluckedHa": 27100,
+				"freshKgPer10a": 432,
+				"freshTonnes": 117100,
+				"arachaTonnes": 23500,
+				"status": "historical"
+			},
+			{
+				"year": 2020,
+				"pluckedHa": 26200,
+				"freshKgPer10a": 413,
+				"freshTonnes": 108100,
+				"arachaTonnes": 21200,
+				"status": "historical"
+			},
+			{
+				"year": 2021,
+				"pluckedHa": 25300,
+				"freshKgPer10a": 419,
+				"freshTonnes": 106100,
+				"arachaTonnes": 21100,
+				"status": "historical"
+			},
+			{
+				"year": 2022,
+				"pluckedHa": 24400,
+				"freshKgPer10a": 475,
+				"freshTonnes": 116000,
+				"arachaTonnes": 22600,
+				"status": "historical"
+			},
+			{
+				"year": 2023,
+				"pluckedHa": 23800,
+				"freshKgPer10a": 448,
+				"freshTonnes": 106600,
+				"arachaTonnes": 21000,
+				"status": "historical"
+			},
+			{
+				"year": 2024,
+				"pluckedHa": 23500,
+				"freshKgPer10a": 493,
+				"freshTonnes": 115900,
+				"arachaTonnes": 22300,
+				"status": "historical"
+			},
+			{
+				"year": 2025,
+				"pluckedHa": 22300,
+				"freshKgPer10a": 461,
+				"freshTonnes": 102800,
+				"arachaTonnes": 20000,
+				"status": "historical"
+			},
+			{
+				"year": 2026,
+				"pluckedHa": 22000,
+				"freshKgPer10a": 571,
+				"freshTonnes": 125600,
+				"arachaTonnes": 24100,
+				"status": "preliminary"
+			}
+		]
+	},
+	"firstFlush2026Preliminary": {
+		"year": 2026,
+		"mainPrefectureTotal": 24100,
+		"byPrefecture": [
+			{
+				"prefecture": "shizuoka",
+				"aracha": 10700,
+				"pluckedHa": 10200,
+				"freshKgPer10a": 536,
+				"freshTonnes": 54700
+			},
+			{
+				"prefecture": "kagoshima",
+				"aracha": 9610,
+				"pluckedHa": 7650,
+				"freshKgPer10a": 676,
+				"freshTonnes": 51700
+			},
+			{ "prefecture": "mie", "aracha": 2150, "pluckedHa": 2270, "freshKgPer10a": 480, "freshTonnes": 10900 },
+			{ "prefecture": "kyoto", "aracha": 1130, "pluckedHa": 1310, "freshKgPer10a": 457, "freshTonnes": 5990 },
+			{ "prefecture": "saitama", "aracha": 475, "pluckedHa": 540, "freshKgPer10a": 419, "freshTonnes": 2260 }
+		]
+	},
+	"sources": [
+		{
+			"label": "2026 first picking by prefecture (preliminary, e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/files/data?sinfid=000040475796&ext=xls",
+			"note": "農林水産省「令和８年産一番茶の摘採面積、10ａ当たり生葉収量、生葉収穫量及び荒茶生産量（主産県）」"
+		},
+		{
+			"label": "MAFF crop statistics (作物統計) — industrial crops / tea release index",
+			"url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/index.html",
+			"note": "Ministry of Agriculture, Forestry and Fisheries landing page listing every tea release and its e-Stat tables."
+		},
+		{
+			"label": "2015 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419574&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2016 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031589180&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2017 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031730165&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2018 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031852259&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2019 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031956897&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2020 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101839&fileKind=0",
+			"note": "All-prefecture survey year (全国調査)."
+		},
+		{
+			"label": "2021 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032210664&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2022 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040068751&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2023 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040187947&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2024 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286495&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2025 crop: plucked area, fresh-leaf harvest and aracha production by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469085&fileKind=0",
+			"note": "Main-prefecture survey (主産県調査) with an estimated national total."
+		},
+		{
+			"label": "2015: cultivated tea area by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031419573&fileKind=0",
+			"note": "栽培面積（全国農業地域別・都道府県別）"
+		},
+		{
+			"label": "2020: cultivated tea area by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032101838&fileKind=0",
+			"note": "栽培面積（全国農業地域別・都道府県別）"
+		},
+		{
+			"label": "2024: cultivated tea area by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040286494&fileKind=0",
+			"note": "栽培面積（全国農業地域別・都道府県別）"
+		},
+		{
+			"label": "2025: cultivated tea area by prefecture (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040469084&fileKind=0",
+			"note": "栽培面積（全国農業地域別・都道府県別）"
+		},
+		{
+			"label": "National long-run table: aracha production since 1926 (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379872&fileKind=0",
+			"note": "全国累年統計表 茶 荒茶生産量 (1926–2024 crops)."
+		},
+		{
+			"label": "National long-run table: cultivated tea area since 1926 (e-Stat Excel)",
+			"url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040379871&fileKind=0",
+			"note": "全国累年統計表 茶 栽培面積 (1926–2024)."
+		},
+		{
+			"label": "2026 first-flush aracha, main prefectures — preliminary (MAFF PDF, 18 Aug 2026)",
+			"url": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/pdf/syukaku_1tya_26.pdf",
+			"note": "令和8年産一番茶の摘採面積、生葉収穫量及び荒茶生産量（主産県）. Preliminary figures."
+		}
+	]
+}
