@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios and Powdered Exports (1926–2026)"
+message: "If you use this dataset or charts, please credit the original Japanese statistical agency (MAFF / Kyoto Prefecture / Japan Tea Export Promotion Council) and link to the interactive explorer."
+type: dataset
+authors:
+  - name: "Prefectures"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/japanese-tea-production-data"
+url: "https://www.prefecturestea.com/data/japanese-tea-production"
+version: "2026.12.16"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+keywords:
+  - japanese-tea
+  - green-tea
+  - matcha
+  - tencha
+  - maff
+  - agriculture
+  - japan
+  - open-data
+  - time-series
