@@ -1,0 +1,51 @@
+{
+  "title": "Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios and Powdered Exports (1926–2026)",
+  "upload_type": "dataset",
+  "description": "<p>Clean, documented English/Japanese open dataset compiled from official Japanese Ministry of Agriculture, Forestry and Fisheries (MAFF) Crop Statistics (作物統計) via e-Stat, National Tea Producers' Federation tea-type surveys, Kyoto Prefecture Tea Survey (Table 3), and Japan Tea Export Promotion Council monthly customs reports.</p><ul><li><strong>100-year national series (1926–2025):</strong> annual crude tea (aracha) production and cultivated tea area (<code>data/japanese-tea-production.csv</code>, 269 rows including 2015–2025 prefecture breakdowns).</li><li><strong>Preliminary 2026 snapshots (kept separate):</strong> five-prefecture first-flush (<em>ichibancha</em>) aracha comparisons (<code>data/ichibancha-2026.csv</code>) and 2020 vs. preliminary 2026 tea cultivation area across 47 prefectures + national total (<code>data/tea-cultivation-area.csv</code>).</li><li><strong>Matcha-leaf (tencha) expansion (2008–2025):</strong> national surveyed tencha totals (1,452 t to 6,278 t, <code>data/tencha-production.csv</code>) and 2024 vs. 2025 prefecture breakdowns (<code>data/tencha-change.csv</code>).</li><li><strong>Kyoto auction price ratio (1977–2025):</strong> 49-year first-harvest tencha-to-sencha average price ratio reaching 5.20× in 2025 (<code>data/kyoto-tencha-sencha-price-ratio.csv</code>).</li><li><strong>Monthly powdered green tea exports (Jan–Oct 2025 vs. 2026):</strong> weight (+7.5%) and value (+72.6%) under Japan Customs HS 0902.10-100 / 0902.20-100 (<code>data/monthly-powder-exports.csv</code>).</li></ul><p>Includes a Frictionless Data <code>datapackage.json</code> manifest, <code>CITATION.cff</code>, three reference charts, and executable Google Colab / Jupyter notebooks (<code>notebooks/japanese_tea_100_years.ipynb</code> and <code>notebooks/explore_japanese_tea_data.ipynb</code>). Row-level official e-Stat and government source URLs are preserved in every CSV.</p>",
+  "creators": [
+    {
+      "name": "Carrabre, Alex",
+      "affiliation": "Prefectures Tea"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "2026.12.17",
+  "keywords": [
+    "Japanese tea",
+    "green tea",
+    "matcha",
+    "tencha",
+    "aracha",
+    "MAFF",
+    "e-Stat",
+    "Japan agriculture",
+    "Shizuoka",
+    "Kagoshima",
+    "Kyoto",
+    "open data",
+    "time series"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.prefecturestea.com/data/japanese-tea-production",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/carrabre/japanese-tea-production-data",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.maff.go.jp/j/tokei/kouhyou/sakumotu/sakkyou_kome/index.html",
+      "relation": "cites",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Original Japanese government statistics (MAFF Crop Statistics via e-Stat, Kyoto Prefecture Tea Survey) are published under Japan's Public Data License 1.0 (PDL 1.0), compatible with CC BY 4.0. Trade tables are compiled from the Japan Tea Export Promotion Council."
+}
