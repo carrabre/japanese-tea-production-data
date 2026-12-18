@@ -4,7 +4,7 @@
   "title": "Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios & Powdered Exports (1926–2026)",
   "description": "Official Japanese Ministry of Agriculture (MAFF) Crop Statistics (1926–2025 national, 2015–2025 prefecture, preliminary 2026 first flush & area), Kyoto Prefecture first-harvest tencha-to-sencha price ratios (1977–2025), surveyed tencha production (2008–2025), and Japan Tea Export Promotion Council monthly green tea exports (Jan–Oct 2025–2026).",
   "homepage": "https://www.prefecturestea.com/data/japanese-tea-production",
-  "version": "2026.12.16",
+  "version": "2026.12.17",
   "licenses": [
     {
       "name": "PDL-1.0",

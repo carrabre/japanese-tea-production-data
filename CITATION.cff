@@ -7,8 +7,8 @@ authors:
     website: "https://www.prefecturestea.com"
 repository-code: "https://github.com/carrabre/japanese-tea-production-data"
 url: "https://www.prefecturestea.com/data/japanese-tea-production"
-version: "2026.12.16"
-date-released: "2026-12-16"
+version: "2026.12.17"
+date-released: "2026-12-17"
 license: CC-BY-4.0
 keywords:
   - japanese-tea

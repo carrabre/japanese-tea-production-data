@@ -1,6 +1,6 @@
 # Japanese Tea Production, Matcha Leaf & Export Data (1926–2026)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrabre/japanese-tea-production-data/blob/main/notebooks/explore_japanese_tea_data.ipynb) [![Release v2026.12.16](https://img.shields.io/github/v/release/carrabre/japanese-tea-production-data)](https://github.com/carrabre/japanese-tea-production-data/releases/tag/v2026.12.16)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrabre/japanese-tea-production-data/blob/main/notebooks/japanese_tea_100_years.ipynb) [![Release v2026.12.17](https://img.shields.io/github/v/release/carrabre/japanese-tea-production-data?color=275d3b)](https://github.com/carrabre/japanese-tea-production-data/releases/latest)
 
 Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto auction price ratios, and monthly powdered green tea exports — compiled into clean, documented English/Japanese CSV & JSON files with row-level source URLs.
 
@@ -12,7 +12,8 @@ Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto aucti
 - **Monthly powdered & other green tea exports (Jan–Oct 2025 vs 2026)** — weight `+7.5%` (`6,889 t → 7,403 t`) vs value `+72.6%` (`¥44.6B → ¥77.0B`)
 
 **Interactive explorer, methodology & live tables:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)  
-**Frictionless Data package descriptor:** [`datapackage.json`](datapackage.json) · **Executable Notebook:** [`notebooks/explore_japanese_tea_data.ipynb`](notebooks/explore_japanese_tea_data.ipynb)
+**Pre-verified 100-year analysis notebook:** [`notebooks/japanese_tea_100_years.ipynb`](notebooks/japanese_tea_100_years.ipynb) ([Open in Colab](https://colab.research.google.com/github/carrabre/japanese-tea-production-data/blob/main/notebooks/japanese_tea_100_years.ipynb)) · **Quick exploration notebook:** [`notebooks/explore_japanese_tea_data.ipynb`](notebooks/explore_japanese_tea_data.ipynb)  
+**Practice reading Japanese tea labels:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · **Frictionless Data descriptor:** [`datapackage.json`](datapackage.json)
 
 ---
 
@@ -61,7 +62,9 @@ print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].su
 | [`data/tencha-change.csv`](data/tencha-change.csv) | 8 | Prefecture-level tencha output comparison (`2024` vs `2025`) |
 | [`data/kyoto-tencha-sencha-price-ratio.csv`](data/kyoto-tencha-sencha-price-ratio.csv) | 49 | Kyoto Prefecture first-harvest tencha ÷ sencha average price ratio (`1977–2025`, Table 3) |
 | [`data/monthly-powder-exports.csv`](data/monthly-powder-exports.csv) | 10 | Monthly world powdered & other green tea exports (`Jan–Oct 2025` vs `2026`, kg & thousand JPY) |
-| [`datapackage.json`](datapackage.json) | — | Frictionless Tabular Data Package manifest (`v2026.12.16`) |
+| [`notebooks/japanese_tea_100_years.ipynb`](notebooks/japanese_tea_100_years.ipynb) | — | Pre-verified Colab/Jupyter notebook with embedded charts analyzing Kagoshima vs. Shizuoka (1926–2025), 2026 export shock, and Kyoto 49-year tencha/sencha price ratio |
+| [`notebooks/explore_japanese_tea_data.ipynb`](notebooks/explore_japanese_tea_data.ipynb) | — | Compact starter notebook for quick data loading |
+| [`datapackage.json`](datapackage.json) | — | Frictionless Tabular Data Package manifest (`v2026.12.17`) |
 
 ---
 
@@ -96,7 +99,8 @@ print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].su
 
 - **Interactive Data Explorer:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)
 - **Daily Japanese Tea Label Kanji Challenge:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
-- **80-Term Japanese Tea Label Decoder:** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **Japanese Tea Label Decoder:** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
+- **91-Card Japanese Tea Label Kanji Anki Deck:** [`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)
 
 ---
 
@@ -111,7 +115,7 @@ Processed and compiled by [Prefectures](https://www.prefecturestea.com). If you 
   author    = {{Prefectures}},
   title     = {Japan Green Tea Production, Tencha Output, Kyoto Auction Ratios and Powdered Exports (1926--2026)},
   year      = {2026},
-  version   = {2026.12.16},
+  version   = {2026.12.17},
   url       = {https://www.prefecturestea.com/data/japanese-tea-production},
   note      = {Compiled from MAFF Crop Statistics (e-Stat), Kyoto Prefecture Tea Survey, and Japan Tea Export Promotion Council}
 }
