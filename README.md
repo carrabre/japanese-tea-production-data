@@ -1,5 +1,7 @@
 # Japanese Tea Production, Matcha Leaf & Export Data (1926–2026)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carrabre/japanese-tea-production-data/blob/main/notebooks/explore_japanese_tea_data.ipynb) [![Release v2026.12.16](https://img.shields.io/github/v/release/carrabre/japanese-tea-production-data)](https://github.com/carrabre/japanese-tea-production-data/releases/tag/v2026.12.16)
+
 Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto auction price ratios, and monthly powdered green tea exports — compiled into clean, documented English/Japanese CSV & JSON files with row-level source URLs.
 
 - **100 years of national aracha output & tea farmland (1926–2025)** from Japan's Ministry of Agriculture, Forestry and Fisheries (MAFF) Crop Statistics (作物統計) on [e-Stat](https://www.e-stat.go.jp/)
@@ -10,7 +12,30 @@ Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto aucti
 - **Monthly powdered & other green tea exports (Jan–Oct 2025 vs 2026)** — weight `+7.5%` (`6,889 t → 7,403 t`) vs value `+72.6%` (`¥44.6B → ¥77.0B`)
 
 **Interactive explorer, methodology & live tables:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)  
-**Frictionless Data package descriptor:** [`datapackage.json`](datapackage.json)
+**Frictionless Data package descriptor:** [`datapackage.json`](datapackage.json) · **Executable Notebook:** [`notebooks/explore_japanese_tea_data.ipynb`](notebooks/explore_japanese_tea_data.ipynb)
+
+---
+
+## Quickstart (DuckDB & Python)
+
+Query directly from raw GitHub URLs with **DuckDB** (zero local download):
+
+```sql
+SELECT year, prefecture, aracha_tonnes, plucked_area_ha
+FROM 'https://raw.githubusercontent.com/carrabre/japanese-tea-production-data/main/data/japanese-tea-production.csv'
+WHERE scope = 'prefecture' AND prefecture IN ('Kagoshima', 'Shizuoka') AND year >= 2020
+ORDER BY year DESC, aracha_tonnes DESC;
+```
+
+Or load with **pandas**:
+
+```python
+import pandas as pd
+url = "https://raw.githubusercontent.com/carrabre/japanese-tea-production-data/main/data/monthly-powder-exports.csv"
+df = pd.read_csv(url)
+print(f"Weight YoY: {(df['2026_kg'].sum() / df['2025_kg'].sum() - 1) * 100:+.1f}%")
+print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].sum() - 1) * 100:+.1f}%")
+```
 
 ---
 
