@@ -48,6 +48,8 @@ print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].su
 
 ![Japan's Matcha-Leaf Output Quadrupled — Kagoshima Beats Kyoto + Shizuoka Combined](charts/03-japan-tencha-boom-2008-2025.png)
 
+**Press & briefing downloads (`v2026.12.17`, `CC-BY-4.0`):** [8-Slide 2026 Matcha Shortage Deck (PDF)](https://github.com/carrabre/japanese-tea-production-data/releases/download/v2026.12.17/2026-matcha-shortage-carousel.pdf) · [2026 Matcha Shortage Explainer Graphic (PNG)](https://github.com/carrabre/japanese-tea-production-data/releases/download/v2026.12.17/07-matcha-shortage-2026-explainer.png)
+
 ---
 
 ## Files Included
