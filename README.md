@@ -97,6 +97,9 @@ print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].su
 
 ## Related Open Tools & Companion Repositories (`CC-BY-4.0` Suite)
 
+- **All 13 Free Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
+- **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
+
 | Repository | Format & Deliverables | Interactive Companion |
 | :--- | :--- | :--- |
 | **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** *(this repo)* | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
