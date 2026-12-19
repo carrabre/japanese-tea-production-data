@@ -95,15 +95,17 @@ print(f"Value YoY:  {(df['2026_thousand_jpy'].sum() / df['2025_thousand_jpy'].su
 
 ---
 
-## Related Open Tools & Companion Repositories
+## Related Open Tools & Companion Repositories (`CC-BY-4.0` Suite)
 
-- **Interactive Data Explorer:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)
-- **Zero-Tracking Embeddable Charts (for blogs & articles):** [prefecturestea.com/embed/tea-production-chart](https://www.prefecturestea.com/embed/tea-production-chart) (`?chart=kagoshima-shizuoka`, `?chart=matcha-exports`, `?chart=tencha-boom` — pure server-rendered SVG, zero cookies/analytics)
-- **Daily Japanese Tea Label Kanji Challenge:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
-- **Japanese Tea Label Decoder:** [prefecturestea.com/japanese-tea-label-decoder](https://www.prefecturestea.com/japanese-tea-label-decoder)
-- **91-Card Japanese Tea Label Kanji Anki Deck (`.apkg`):** [`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)
-- **Japan Konbini & Vending Tea Pocket Guide (Lock-Screen PNG + PDF):** [`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)
-- **21-Day Coffee-to-Matcha Taper Tracker (PDF + Checklist):** [`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)
+| Repository | Format & Deliverables | Interactive Companion |
+| :--- | :--- | :--- |
+| **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** *(this repo)* | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
+| **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** | Verified brewing, caffeine, cultivar & matcha latte CSV/JSON + printable kitchen cheat-sheet PNG & PDF | [Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Matcha Calculator](https://www.prefecturestea.com/matcha-ratio-calculator) |
+| **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
+| **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
+| **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) |
+
+*Embeddable chart query options on [`/embed/tea-production-chart`](https://www.prefecturestea.com/embed/tea-production-chart): `?chart=kagoshima-shizuoka`, `?chart=matcha-exports`, `?chart=tencha-boom` (pure server-rendered SVG, zero cookies/analytics).*
 
 ---
 
