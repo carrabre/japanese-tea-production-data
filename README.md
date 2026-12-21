@@ -13,7 +13,8 @@ Official Japanese green tea production, matcha-leaf (tencha) output, Kyoto aucti
 
 **Interactive explorer, methodology & live tables:** [prefecturestea.com/data/japanese-tea-production](https://www.prefecturestea.com/data/japanese-tea-production)  
 **Pre-verified 100-year analysis notebook:** [`notebooks/japanese_tea_100_years.ipynb`](notebooks/japanese_tea_100_years.ipynb) ([Open in Colab](https://colab.research.google.com/github/carrabre/japanese-tea-production-data/blob/main/notebooks/japanese_tea_100_years.ipynb)) · **Quick exploration notebook:** [`notebooks/explore_japanese_tea_data.ipynb`](notebooks/explore_japanese_tea_data.ipynb)  
-**Practice reading Japanese tea labels:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · **Frictionless Data descriptor:** [`datapackage.json`](datapackage.json)
+**Practice reading Japanese tea labels:** [prefecturestea.com/japanese-tea-label-quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · **Frictionless Data descriptor:** [`datapackage.json`](datapackage.json)  
+**All 19 tea prefectures grouped by region, with cultivars and harvest timing:** [prefecturestea.com/japanese-tea-regions](https://www.prefecturestea.com/japanese-tea-regions) · **Matcha guide with the 2025 tencha survey figures:** [prefecturestea.com/japanese-matcha-guide](https://www.prefecturestea.com/japanese-matcha-guide)
 
 ---
 
