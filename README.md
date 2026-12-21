@@ -136,9 +136,3 @@ Processed and compiled by [Prefectures](https://www.prefecturestea.com). If you 
 ```
 
 Corrections and additional e-Stat table requests are welcome via GitHub issues.
-
----
-
-## Taste Single-Prefecture Japanese Tea
-
-Maintained by [Prefectures Tea](https://www.prefecturestea.com). Compare deep-steamed Fukuoka sencha and Miyazaki Nichinan-Midori side by side with our [Japanese Tea Samplers & Starter Kits](https://www.prefecturestea.com/japanese-tea-sampler) (standard US shipping included), or request café/restaurant trade pricing on our [Wholesale Japanese Green Tea](https://www.prefecturestea.com/wholesale) desk.
